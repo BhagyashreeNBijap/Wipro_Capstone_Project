@@ -1,0 +1,4 @@
+2026-02-21 14:16:35,731 - INFO - --- STARTING NEGATIVE TEST: REMOVE WITHOUT ADDING ---
+2026-02-21 14:16:42,621 - INFO - Trying to remove product without adding...
+2026-02-21 14:16:52,665 - INFO - Expected failure occurred. Item was never added.
+2026-02-21 14:16:52,755 - INFO - Manual error screenshot saved: reports\run_2026-02-21_14-14-30\errors\remove_without_adding.png

@@ -1,0 +1,528 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.12.4 on win32)" generated="2026-02-20T13:24:09.566052" rpa="false" schemaversion="5">
+<suite id="s1" name="Robot" source="C:\Users\Admin\Desktop\Wipro_Group5_Project-main\Foodie_App\tests\robot">
+<suite id="s1-s1" name="Order Tests" source="C:\Users\Admin\Desktop\Wipro_Group5_Project-main\Foodie_App\tests\robot\order_tests.robot">
+<kw name="Create API Session" owner="keywords" type="SETUP">
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2026-02-20T13:24:09.848993" level="INFO">Creating Session using : alias=foodie, url=http://127.0.0.1:5000, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
+<arg>${SESSION}</arg>
+<arg>${BASE_URL}</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2026-02-20T13:24:09.847985" elapsed="0.001008"/>
+</kw>
+<status status="PASS" start="2026-02-20T13:24:09.846983" elapsed="0.002010"/>
+</kw>
+<test id="s1-s1-t1" name="Complete Order Flow" line="7">
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2026-02-20T13:24:09.850008" level="INFO">${restaurant} = {'name': 'FlowResto', 'category': 'Indian', 'location': 'Hyderabad', 'contact': '9999999999'}</msg>
+<var>${restaurant}</var>
+<arg>name=FlowResto</arg>
+<arg>category=Indian</arg>
+<arg>location=Hyderabad</arg>
+<arg>contact=9999999999</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2026-02-20T13:24:09.850008" elapsed="0.000000"/>
+</kw>
+<kw name="Create Restaurant" owner="keywords">
+<kw name="POST On Session" owner="RequestsLibrary">
+<msg time="2026-02-20T13:24:09.862565" level="INFO">POST Request : url=http://127.0.0.1:5000/api/v1/restaurants 
+ path_url=/api/v1/restaurants 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '93', 'Content-Type': 'application/json'} 
+ body=b'{"name": "FlowResto", "category": "Indian", "location": "Hyderabad", "contact": "9999999999"}' 
+ </msg>
+<msg time="2026-02-20T13:24:09.862565" level="INFO">POST Response : url=http://127.0.0.1:5000/api/v1/restaurants 
+ status=201, reason=CREATED 
+ headers={'Server': 'Werkzeug/3.1.5 Python/3.12.4', 'Date': 'Fri, 20 Feb 2026 07:54:09 GMT', 'Content-Type': 'application/json', 'Content-Length': '157', 'Connection': 'close'} 
+ body={
+  "approved": false,
+  "category": "Indian",
+  "contact": "9999999999",
+  "disabled": false,
+  "id": 1,
+  "location": "Hyderabad",
+  "name": "FlowResto"
+}
+ 
+ </msg>
+<msg time="2026-02-20T13:24:09.862565" level="INFO">${response} = &lt;Response [201]&gt;</msg>
+<var>${response}</var>
+<arg>${SESSION}</arg>
+<arg>/api/v1/restaurants</arg>
+<arg>json=${payload}</arg>
+<doc>Sends a POST request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-02-20T13:24:09.851500" elapsed="0.011065"/>
+</kw>
+<return>
+<value>${response}</value>
+<status status="PASS" start="2026-02-20T13:24:09.862565" elapsed="0.000000"/>
+</return>
+<msg time="2026-02-20T13:24:09.863577" level="INFO">${rest_response} = &lt;Response [201]&gt;</msg>
+<var>${rest_response}</var>
+<arg>${restaurant}</arg>
+<status status="PASS" start="2026-02-20T13:24:09.850993" elapsed="0.012584"/>
+</kw>
+<kw name="Status Should Be" owner="RequestsLibrary">
+<arg>201</arg>
+<arg>${rest_response}</arg>
+<doc>Fails if response status code is different than the expected.</doc>
+<status status="PASS" start="2026-02-20T13:24:09.863577" elapsed="0.000000"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-02-20T13:24:09.866381" level="INFO">${rest_body} = {'approved': False, 'category': 'Indian', 'contact': '9999999999', 'disabled': False, 'id': 1, 'location': 'Hyderabad', 'name': 'FlowResto'}</msg>
+<var>${rest_body}</var>
+<arg>${rest_response.json()}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-02-20T13:24:09.864871" elapsed="0.001510"/>
+</kw>
+<kw name="Get From Dictionary" owner="Collections">
+<msg time="2026-02-20T13:24:09.867919" level="INFO">${rest_id} = 1</msg>
+<var>${rest_id}</var>
+<arg>${rest_body}</arg>
+<arg>id</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="PASS" start="2026-02-20T13:24:09.867402" elapsed="0.000517"/>
+</kw>
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2026-02-20T13:24:09.868933" level="INFO">${dish} = {'name': 'Biryani', 'type': 'Veg', 'price': '200', 'available_time': '12:00', 'image': 'b.jpg'}</msg>
+<var>${dish}</var>
+<arg>name=Biryani</arg>
+<arg>type=Veg</arg>
+<arg>price=200</arg>
+<arg>available_time=12:00</arg>
+<arg>image=b.jpg</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2026-02-20T13:24:09.867919" elapsed="0.001014"/>
+</kw>
+<kw name="Add Dish" owner="keywords">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-02-20T13:24:09.871444" level="INFO">${endpoint} = /api/v1/restaurants/1/dishes</msg>
+<var>${endpoint}</var>
+<arg>/api/v1/restaurants/${restaurant_id}/dishes</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-02-20T13:24:09.871444" elapsed="0.000000"/>
+</kw>
+<kw name="POST On Session" owner="RequestsLibrary">
+<msg time="2026-02-20T13:24:09.877060" level="INFO">POST Request : url=http://127.0.0.1:5000/api/v1/restaurants/1/dishes 
+ path_url=/api/v1/restaurants/1/dishes 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '95', 'Content-Type': 'application/json'} 
+ body=b'{"name": "Biryani", "type": "Veg", "price": "200", "available_time": "12:00", "image": "b.jpg"}' 
+ </msg>
+<msg time="2026-02-20T13:24:09.877060" level="INFO">POST Response : url=http://127.0.0.1:5000/api/v1/restaurants/1/dishes 
+ status=201, reason=CREATED 
+ headers={'Server': 'Werkzeug/3.1.5 Python/3.12.4', 'Date': 'Fri, 20 Feb 2026 07:54:09 GMT', 'Content-Type': 'application/json', 'Content-Length': '160', 'Connection': 'close'} 
+ body={
+  "available_time": "12:00",
+  "enabled": true,
+  "id": 1,
+  "image": "b.jpg",
+  "name": "Biryani",
+  "price": "200",
+  "restaurant_id": 1,
+  "type": "Veg"
+}
+ 
+ </msg>
+<msg time="2026-02-20T13:24:09.877060" level="INFO">${response} = &lt;Response [201]&gt;</msg>
+<var>${response}</var>
+<arg>${SESSION}</arg>
+<arg>${endpoint}</arg>
+<arg>json=${payload}</arg>
+<doc>Sends a POST request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-02-20T13:24:09.871444" elapsed="0.005616"/>
+</kw>
+<return>
+<value>${response}</value>
+<status status="PASS" start="2026-02-20T13:24:09.877060" elapsed="0.001002"/>
+</return>
+<msg time="2026-02-20T13:24:09.878062" level="INFO">${dish_response} = &lt;Response [201]&gt;</msg>
+<var>${dish_response}</var>
+<arg>${rest_id}</arg>
+<arg>${dish}</arg>
+<status status="PASS" start="2026-02-20T13:24:09.869934" elapsed="0.008128"/>
+</kw>
+<kw name="Status Should Be" owner="RequestsLibrary">
+<arg>201</arg>
+<arg>${dish_response}</arg>
+<doc>Fails if response status code is different than the expected.</doc>
+<status status="PASS" start="2026-02-20T13:24:09.878062" elapsed="0.001009"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-02-20T13:24:09.880516" level="INFO">${dish_body} = {'available_time': '12:00', 'enabled': True, 'id': 1, 'image': 'b.jpg', 'name': 'Biryani', 'price': '200', 'restaurant_id': 1, 'type': 'Veg'}</msg>
+<var>${dish_body}</var>
+<arg>${dish_response.json()}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-02-20T13:24:09.879071" elapsed="0.001445"/>
+</kw>
+<kw name="Get From Dictionary" owner="Collections">
+<msg time="2026-02-20T13:24:09.882110" level="INFO">${dish_id} = 1</msg>
+<var>${dish_id}</var>
+<arg>${dish_body}</arg>
+<arg>id</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="PASS" start="2026-02-20T13:24:09.881098" elapsed="0.001012"/>
+</kw>
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2026-02-20T13:24:09.882110" level="INFO">${user} = {'name': 'FlowUser', 'email': 'flow@test.com', 'password': 'password123'}</msg>
+<var>${user}</var>
+<arg>name=FlowUser</arg>
+<arg>email=flow@test.com</arg>
+<arg>password=password123</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2026-02-20T13:24:09.882110" elapsed="0.000000"/>
+</kw>
+<kw name="Create User" owner="keywords">
+<kw name="POST On Session" owner="RequestsLibrary">
+<msg time="2026-02-20T13:24:09.887927" level="INFO">POST Request : url=http://127.0.0.1:5000/api/v1/users/register 
+ path_url=/api/v1/users/register 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '73', 'Content-Type': 'application/json'} 
+ body=b'{"name": "FlowUser", "email": "flow@test.com", "password": "password123"}' 
+ </msg>
+<msg time="2026-02-20T13:24:09.887927" level="INFO">POST Response : url=http://127.0.0.1:5000/api/v1/users/register 
+ status=201, reason=CREATED 
+ headers={'Server': 'Werkzeug/3.1.5 Python/3.12.4', 'Date': 'Fri, 20 Feb 2026 07:54:09 GMT', 'Content-Type': 'application/json', 'Content-Length': '93', 'Connection': 'close'} 
+ body={
+  "email": "flow@test.com",
+  "id": 1,
+  "name": "FlowUser",
+  "password": "password123"
+}
+ 
+ </msg>
+<msg time="2026-02-20T13:24:09.888582" level="INFO">${response} = &lt;Response [201]&gt;</msg>
+<var>${response}</var>
+<arg>${SESSION}</arg>
+<arg>/api/v1/users/register</arg>
+<arg>json=${payload}</arg>
+<doc>Sends a POST request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-02-20T13:24:09.883110" elapsed="0.005472"/>
+</kw>
+<return>
+<value>${response}</value>
+<status status="PASS" start="2026-02-20T13:24:09.888582" elapsed="0.000000"/>
+</return>
+<msg time="2026-02-20T13:24:09.888582" level="INFO">${user_response} = &lt;Response [201]&gt;</msg>
+<var>${user_response}</var>
+<arg>${user}</arg>
+<status status="PASS" start="2026-02-20T13:24:09.883110" elapsed="0.005472"/>
+</kw>
+<kw name="Status Should Be" owner="RequestsLibrary">
+<arg>201</arg>
+<arg>${user_response}</arg>
+<doc>Fails if response status code is different than the expected.</doc>
+<status status="PASS" start="2026-02-20T13:24:09.889595" elapsed="0.000000"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-02-20T13:24:09.891151" level="INFO">${user_body} = {'email': 'flow@test.com', 'id': 1, 'name': 'FlowUser', 'password': 'password123'}</msg>
+<var>${user_body}</var>
+<arg>${user_response.json()}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-02-20T13:24:09.889595" elapsed="0.001556"/>
+</kw>
+<kw name="Get From Dictionary" owner="Collections">
+<msg time="2026-02-20T13:24:09.892674" level="INFO">${user_id} = 1</msg>
+<var>${user_id}</var>
+<arg>${user_body}</arg>
+<arg>id</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="PASS" start="2026-02-20T13:24:09.891151" elapsed="0.001523"/>
+</kw>
+<kw name="Create List" owner="BuiltIn">
+<msg time="2026-02-20T13:24:09.893689" level="INFO">${dish_list} = [1]</msg>
+<var>${dish_list}</var>
+<arg>${dish_id}</arg>
+<doc>Returns a list containing given items.</doc>
+<status status="PASS" start="2026-02-20T13:24:09.892674" elapsed="0.001015"/>
+</kw>
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2026-02-20T13:24:09.894693" level="INFO">${order_payload} = {'user_id': 1, 'restaurant_id': 1, 'dishes': [1]}</msg>
+<var>${order_payload}</var>
+<arg>user_id=${user_id}</arg>
+<arg>restaurant_id=${rest_id}</arg>
+<arg>dishes=${dish_list}</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2026-02-20T13:24:09.893689" elapsed="0.001004"/>
+</kw>
+<kw name="Place Order" owner="keywords">
+<kw name="POST On Session" owner="RequestsLibrary">
+<msg time="2026-02-20T13:24:09.900223" level="INFO">POST Request : url=http://127.0.0.1:5000/api/v1/orders 
+ path_url=/api/v1/orders 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '49', 'Content-Type': 'application/json'} 
+ body=b'{"user_id": 1, "restaurant_id": 1, "dishes": [1]}' 
+ </msg>
+<msg time="2026-02-20T13:24:09.900223" level="INFO">POST Response : url=http://127.0.0.1:5000/api/v1/orders 
+ status=201, reason=CREATED 
+ headers={'Server': 'Werkzeug/3.1.5 Python/3.12.4', 'Date': 'Fri, 20 Feb 2026 07:54:09 GMT', 'Content-Type': 'application/json', 'Content-Length': '77', 'Connection': 'close'} 
+ body={
+  "dishes": [
+    1
+  ],
+  "id": 1,
+  "restaurant_id": 1,
+  "user_id": 1
+}
+ 
+ </msg>
+<msg time="2026-02-20T13:24:09.901230" level="INFO">${response} = &lt;Response [201]&gt;</msg>
+<var>${response}</var>
+<arg>${SESSION}</arg>
+<arg>/api/v1/orders</arg>
+<arg>json=${payload}</arg>
+<doc>Sends a POST request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-02-20T13:24:09.896203" elapsed="0.005027"/>
+</kw>
+<return>
+<value>${response}</value>
+<status status="PASS" start="2026-02-20T13:24:09.901230" elapsed="0.000000"/>
+</return>
+<msg time="2026-02-20T13:24:09.901742" level="INFO">${order_response} = &lt;Response [201]&gt;</msg>
+<var>${order_response}</var>
+<arg>${order_payload}</arg>
+<status status="PASS" start="2026-02-20T13:24:09.894693" elapsed="0.007049"/>
+</kw>
+<kw name="Status Should Be" owner="RequestsLibrary">
+<arg>201</arg>
+<arg>${order_response}</arg>
+<doc>Fails if response status code is different than the expected.</doc>
+<status status="PASS" start="2026-02-20T13:24:09.901742" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2026-02-20T13:24:09.848993" elapsed="0.052749"/>
+</test>
+<status status="PASS" start="2026-02-20T13:24:09.621141" elapsed="0.284922"/>
+</suite>
+<suite id="s1-s2" name="Restaurant Tests" source="C:\Users\Admin\Desktop\Wipro_Group5_Project-main\Foodie_App\tests\robot\restaurant_tests.robot">
+<kw name="Create API Session" owner="keywords" type="SETUP">
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2026-02-20T13:24:09.915994" level="INFO">Creating Session using : alias=foodie, url=http://127.0.0.1:5000, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
+<arg>${SESSION}</arg>
+<arg>${BASE_URL}</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2026-02-20T13:24:09.915994" elapsed="0.001014"/>
+</kw>
+<status status="PASS" start="2026-02-20T13:24:09.915994" elapsed="0.001014"/>
+</kw>
+<test id="s1-s2-t1" name="Create Restaurant Positive" line="7">
+<kw name="Create Restaurant" owner="keywords">
+<kw name="POST On Session" owner="RequestsLibrary">
+<msg time="2026-02-20T13:24:09.922541" level="INFO">POST Request : url=http://127.0.0.1:5000/api/v1/restaurants 
+ path_url=/api/v1/restaurants 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '94', 'Content-Type': 'application/json'} 
+ body=b'{"name": "RobotResto", "category": "Indian", "location": "Hyderabad", "contact": "9999999999"}' 
+ </msg>
+<msg time="2026-02-20T13:24:09.923058" level="INFO">POST Response : url=http://127.0.0.1:5000/api/v1/restaurants 
+ status=201, reason=CREATED 
+ headers={'Server': 'Werkzeug/3.1.5 Python/3.12.4', 'Date': 'Fri, 20 Feb 2026 07:54:09 GMT', 'Content-Type': 'application/json', 'Content-Length': '158', 'Connection': 'close'} 
+ body={
+  "approved": false,
+  "category": "Indian",
+  "contact": "9999999999",
+  "disabled": false,
+  "id": 2,
+  "location": "Hyderabad",
+  "name": "RobotResto"
+}
+ 
+ </msg>
+<msg time="2026-02-20T13:24:09.923058" level="INFO">${response} = &lt;Response [201]&gt;</msg>
+<var>${response}</var>
+<arg>${SESSION}</arg>
+<arg>/api/v1/restaurants</arg>
+<arg>json=${payload}</arg>
+<doc>Sends a POST request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-02-20T13:24:09.918013" elapsed="0.005045"/>
+</kw>
+<return>
+<value>${response}</value>
+<status status="PASS" start="2026-02-20T13:24:09.923058" elapsed="0.000000"/>
+</return>
+<msg time="2026-02-20T13:24:09.923058" level="INFO">${response} = &lt;Response [201]&gt;</msg>
+<var>${response}</var>
+<arg>${RESTAURANT_DATA}</arg>
+<status status="PASS" start="2026-02-20T13:24:09.917008" elapsed="0.006050"/>
+</kw>
+<kw name="Status Should Be" owner="RequestsLibrary">
+<arg>201</arg>
+<arg>${response}</arg>
+<doc>Fails if response status code is different than the expected.</doc>
+<status status="PASS" start="2026-02-20T13:24:09.924061" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2026-02-20T13:24:09.917008" elapsed="0.008058"/>
+</test>
+<test id="s1-s2-t2" name="Create Restaurant Negative" line="11">
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2026-02-20T13:24:09.927556" level="INFO">${invalid} = {'category': 'Indian'}</msg>
+<var>${invalid}</var>
+<arg>category=Indian</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2026-02-20T13:24:09.926070" elapsed="0.001486"/>
+</kw>
+<kw name="Create Restaurant" owner="keywords">
+<kw name="POST On Session" owner="RequestsLibrary">
+<msg time="2026-02-20T13:24:09.933611" level="INFO">POST Request : url=http://127.0.0.1:5000/api/v1/restaurants 
+ path_url=/api/v1/restaurants 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '22', 'Content-Type': 'application/json'} 
+ body=b'{"category": "Indian"}' 
+ </msg>
+<msg time="2026-02-20T13:24:09.933611" level="INFO">POST Response : url=http://127.0.0.1:5000/api/v1/restaurants 
+ status=201, reason=CREATED 
+ headers={'Server': 'Werkzeug/3.1.5 Python/3.12.4', 'Date': 'Fri, 20 Feb 2026 07:54:09 GMT', 'Content-Type': 'application/json', 'Content-Length': '80', 'Connection': 'close'} 
+ body={
+  "approved": false,
+  "category": "Indian",
+  "disabled": false,
+  "id": 3
+}
+ 
+ </msg>
+<msg time="2026-02-20T13:24:09.933611" level="INFO">${response} = &lt;Response [201]&gt;</msg>
+<var>${response}</var>
+<arg>${SESSION}</arg>
+<arg>/api/v1/restaurants</arg>
+<arg>json=${payload}</arg>
+<doc>Sends a POST request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-02-20T13:24:09.928577" elapsed="0.005034"/>
+</kw>
+<return>
+<value>${response}</value>
+<status status="PASS" start="2026-02-20T13:24:09.933611" elapsed="0.000000"/>
+</return>
+<msg time="2026-02-20T13:24:09.933611" level="INFO">${response} = &lt;Response [201]&gt;</msg>
+<var>${response}</var>
+<arg>${invalid}</arg>
+<status status="PASS" start="2026-02-20T13:24:09.928577" elapsed="0.005034"/>
+</kw>
+<kw name="Status Should Be" owner="RequestsLibrary">
+<msg time="2026-02-20T13:24:09.935493" level="FAIL">Url: http://127.0.0.1:5000/api/v1/restaurants Expected status: 201 != 400</msg>
+<arg>400</arg>
+<arg>${response}</arg>
+<doc>Fails if response status code is different than the expected.</doc>
+<status status="FAIL" start="2026-02-20T13:24:09.935493" elapsed="0.039033">Url: http://127.0.0.1:5000/api/v1/restaurants Expected status: 201 != 400</status>
+</kw>
+<status status="FAIL" start="2026-02-20T13:24:09.926070" elapsed="0.048456">Url: http://127.0.0.1:5000/api/v1/restaurants Expected status: 201 != 400</status>
+</test>
+<status status="FAIL" start="2026-02-20T13:24:09.908421" elapsed="0.068630"/>
+</suite>
+<suite id="s1-s3" name="User Tests" source="C:\Users\Admin\Desktop\Wipro_Group5_Project-main\Foodie_App\tests\robot\user_tests.robot">
+<kw name="Create API Session" owner="keywords" type="SETUP">
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2026-02-20T13:24:09.983065" level="INFO">Creating Session using : alias=foodie, url=http://127.0.0.1:5000, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
+<arg>${SESSION}</arg>
+<arg>${BASE_URL}</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2026-02-20T13:24:09.983065" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2026-02-20T13:24:09.981554" elapsed="0.001511"/>
+</kw>
+<test id="s1-s3-t1" name="Register User Positive" line="7">
+<kw name="Create User" owner="keywords">
+<kw name="POST On Session" owner="RequestsLibrary">
+<msg time="2026-02-20T13:24:09.989615" level="INFO">POST Request : url=http://127.0.0.1:5000/api/v1/users/register 
+ path_url=/api/v1/users/register 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '75', 'Content-Type': 'application/json'} 
+ body=b'{"name": "RobotUser", "email": "robot@test.com", "password": "password123"}' 
+ </msg>
+<msg time="2026-02-20T13:24:09.989615" level="INFO">POST Response : url=http://127.0.0.1:5000/api/v1/users/register 
+ status=201, reason=CREATED 
+ headers={'Server': 'Werkzeug/3.1.5 Python/3.12.4', 'Date': 'Fri, 20 Feb 2026 07:54:09 GMT', 'Content-Type': 'application/json', 'Content-Length': '95', 'Connection': 'close'} 
+ body={
+  "email": "robot@test.com",
+  "id": 2,
+  "name": "RobotUser",
+  "password": "password123"
+}
+ 
+ </msg>
+<msg time="2026-02-20T13:24:09.989615" level="INFO">${response} = &lt;Response [201]&gt;</msg>
+<var>${response}</var>
+<arg>${SESSION}</arg>
+<arg>/api/v1/users/register</arg>
+<arg>json=${payload}</arg>
+<doc>Sends a POST request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-02-20T13:24:09.985078" elapsed="0.004537"/>
+</kw>
+<return>
+<value>${response}</value>
+<status status="PASS" start="2026-02-20T13:24:09.989615" elapsed="0.000000"/>
+</return>
+<msg time="2026-02-20T13:24:09.989615" level="INFO">${response} = &lt;Response [201]&gt;</msg>
+<var>${response}</var>
+<arg>${USER_DATA}</arg>
+<status status="PASS" start="2026-02-20T13:24:09.984078" elapsed="0.005537"/>
+</kw>
+<kw name="Status Should Be" owner="RequestsLibrary">
+<arg>201</arg>
+<arg>${response}</arg>
+<doc>Fails if response status code is different than the expected.</doc>
+<status status="PASS" start="2026-02-20T13:24:09.991127" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2026-02-20T13:24:09.983065" elapsed="0.009071"/>
+</test>
+<test id="s1-s3-t2" name="Register User Negative" line="11">
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2026-02-20T13:24:09.993146" level="INFO">${invalid} = {'name': 'OnlyName'}</msg>
+<var>${invalid}</var>
+<arg>name=OnlyName</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2026-02-20T13:24:09.993146" elapsed="0.000000"/>
+</kw>
+<kw name="Create User" owner="keywords">
+<kw name="POST On Session" owner="RequestsLibrary">
+<msg time="2026-02-20T13:24:10.000504" level="INFO">POST Request : url=http://127.0.0.1:5000/api/v1/users/register 
+ path_url=/api/v1/users/register 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '20', 'Content-Type': 'application/json'} 
+ body=b'{"name": "OnlyName"}' 
+ </msg>
+<msg time="2026-02-20T13:24:10.000504" level="INFO">POST Response : url=http://127.0.0.1:5000/api/v1/users/register 
+ status=201, reason=CREATED 
+ headers={'Server': 'Werkzeug/3.1.5 Python/3.12.4', 'Date': 'Fri, 20 Feb 2026 07:54:10 GMT', 'Content-Type': 'application/json', 'Content-Length': '36', 'Connection': 'close'} 
+ body={
+  "id": 3,
+  "name": "OnlyName"
+}
+ 
+ </msg>
+<msg time="2026-02-20T13:24:10.001595" level="INFO">${response} = &lt;Response [201]&gt;</msg>
+<var>${response}</var>
+<arg>${SESSION}</arg>
+<arg>/api/v1/users/register</arg>
+<arg>json=${payload}</arg>
+<doc>Sends a POST request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-02-20T13:24:09.994458" elapsed="0.007137"/>
+</kw>
+<return>
+<value>${response}</value>
+<status status="PASS" start="2026-02-20T13:24:10.001595" elapsed="0.000000"/>
+</return>
+<msg time="2026-02-20T13:24:10.001595" level="INFO">${response} = &lt;Response [201]&gt;</msg>
+<var>${response}</var>
+<arg>${invalid}</arg>
+<status status="PASS" start="2026-02-20T13:24:09.994458" elapsed="0.007137"/>
+</kw>
+<kw name="Status Should Be" owner="RequestsLibrary">
+<msg time="2026-02-20T13:24:10.003107" level="FAIL">Url: http://127.0.0.1:5000/api/v1/users/register Expected status: 201 != 400</msg>
+<arg>400</arg>
+<arg>${response}</arg>
+<doc>Fails if response status code is different than the expected.</doc>
+<status status="FAIL" start="2026-02-20T13:24:10.002593" elapsed="0.000514">Url: http://127.0.0.1:5000/api/v1/users/register Expected status: 201 != 400</status>
+</kw>
+<status status="FAIL" start="2026-02-20T13:24:09.993146" elapsed="0.010972">Url: http://127.0.0.1:5000/api/v1/users/register Expected status: 201 != 400</status>
+</test>
+<status status="FAIL" start="2026-02-20T13:24:09.979048" elapsed="0.025070"/>
+</suite>
+<status status="FAIL" start="2026-02-20T13:24:09.568610" elapsed="0.437515"/>
+</suite>
+<statistics>
+<total>
+<stat pass="3" fail="2" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Robot" id="s1" pass="3" fail="2" skip="0">Robot</stat>
+<stat name="Order Tests" id="s1-s1" pass="1" fail="0" skip="0">Robot.Order Tests</stat>
+<stat name="Restaurant Tests" id="s1-s2" pass="1" fail="1" skip="0">Robot.Restaurant Tests</stat>
+<stat name="User Tests" id="s1-s3" pass="1" fail="1" skip="0">Robot.User Tests</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
