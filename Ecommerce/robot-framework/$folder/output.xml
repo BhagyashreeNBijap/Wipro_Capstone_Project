@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.4.1 (Python 3.12.4 on win32)" generated="2026-02-21T14:53:38.368433" rpa="false" schemaversion="5">
+<robot generator="Robot 7.4.1 (Python 3.12.4 on win32)" generated="2026-02-22T15:15:27.100140" rpa="false" schemaversion="5">
 <suite id="s1" name="Tests" source="C:\Users\Admin\Desktop\Wipro_Group5_Project-main\Ecommerce\robot-framework\tests">
 <suite id="s1-s1" name="00 Invalid Login" source="C:\Users\Admin\Desktop\Wipro_Group5_Project-main\Ecommerce\robot-framework\tests\00_invalid_login.robot">
 <kw name="Open Website" owner="ecommerce_keywords" type="SETUP">
@@ -10,13 +10,13 @@
 <arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
 <arg>sys, selenium.webdriver</arg>
 <doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:38.646958" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:27.453894" elapsed="0.000000"/>
 </kw>
 <kw name="Evaluate" owner="BuiltIn">
 <var>${temp_dir}</var>
 <arg>__import__('tempfile').mkdtemp()</arg>
 <doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:38.646958" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:27.453894" elapsed="0.000000"/>
 </kw>
 <kw name="Create Dictionary" owner="BuiltIn">
 <var>${prefs}</var>
@@ -24,7 +24,7 @@
 <arg>profile.password_manager_enabled=False</arg>
 <arg>profile.default_content_setting_values.notifications=2</arg>
 <doc>Creates and returns a dictionary based on the given ``items``.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:38.646958" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:27.453894" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
@@ -32,124 +32,124 @@
 <arg>prefs</arg>
 <arg>${prefs}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:38.646958" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:27.453894" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${incognito}</var>
 <arg>--incognito</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:38.646958" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:27.453894" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${disable_pw}</var>
 <arg>--disable-features=PasswordLeakDetection</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:38.646958" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:27.453894" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${disable_notify}</var>
 <arg>--disable-notifications</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:38.646958" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:27.453894" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${no_first}</var>
 <arg>--no-first-run</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:38.646958" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:27.453894" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${no_default}</var>
 <arg>--no-default-browser-check</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:38.647957" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:27.453894" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${maximize}</var>
 <arg>--start-maximized</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:38.647957" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:27.453894" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${profile}</var>
 <arg>--user-data-dir=${temp_dir}</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:38.647957" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:27.453894" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${incognito}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:38.647957" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:27.453894" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${disable_pw}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:38.647957" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:27.453894" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${disable_notify}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:38.647957" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:27.454893" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${no_first}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:38.647957" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:27.454893" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${no_default}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:38.647957" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:27.454893" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${maximize}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:38.647957" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:27.454893" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${profile}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:38.647957" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:27.454893" elapsed="0.000000"/>
 </kw>
 <kw name="Create Webdriver" owner="SeleniumLibrary">
 <arg>Chrome</arg>
 <arg>options=${options}</arg>
 <doc>Creates an instance of Selenium WebDriver.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:38.647957" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:27.454893" elapsed="0.000000"/>
 </kw>
 <kw name="Go To" owner="SeleniumLibrary">
 <arg>${URL}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:38.647957" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:27.454893" elapsed="0.000000"/>
 </kw>
-<status status="NOT RUN" start="2026-02-21T14:53:38.645940" elapsed="0.002017"/>
+<status status="NOT RUN" start="2026-02-22T15:15:27.453009" elapsed="0.001884"/>
 </branch>
 <branch type="ELSE IF" condition="'${BROWSER}' == 'Edge'">
 <kw name="Open Browser" owner="SeleniumLibrary">
 <arg>${URL}</arg>
 <arg>Edge</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:38.648956" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:27.454893" elapsed="0.000000"/>
 </kw>
 <kw name="Maximize Browser Window" owner="SeleniumLibrary">
 <doc>Maximizes current browser window.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:38.648956" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:27.454893" elapsed="0.000000"/>
 </kw>
-<status status="NOT RUN" start="2026-02-21T14:53:38.647957" elapsed="0.000999"/>
+<status status="NOT RUN" start="2026-02-22T15:15:27.454893" elapsed="0.000000"/>
 </branch>
 <branch type="ELSE IF" condition="'${BROWSER}' == 'Firefox'">
 <kw name="Evaluate" owner="BuiltIn">
@@ -157,62 +157,62 @@
 <arg>sys.modules['selenium.webdriver'].FirefoxOptions()</arg>
 <arg>sys, selenium.webdriver</arg>
 <doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:38.648956" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:27.454893" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${ff_options}</arg>
 <arg>add_argument</arg>
 <arg>-private</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:38.648956" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:27.454893" elapsed="0.000000"/>
 </kw>
 <kw name="Create Webdriver" owner="SeleniumLibrary">
 <arg>Firefox</arg>
 <arg>options=${ff_options}</arg>
 <doc>Creates an instance of Selenium WebDriver.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:38.648956" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:27.455892" elapsed="0.000000"/>
 </kw>
 <kw name="Go To" owner="SeleniumLibrary">
 <arg>${URL}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:38.648956" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:27.455892" elapsed="0.000000"/>
 </kw>
-<status status="NOT RUN" start="2026-02-21T14:53:38.648956" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:27.454893" elapsed="0.000999"/>
 </branch>
-<status status="PASS" start="2026-02-21T14:53:38.645940" elapsed="0.003016"/>
+<status status="PASS" start="2026-02-22T15:15:27.453009" elapsed="0.002883"/>
 </if>
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
-<msg time="2026-02-21T14:53:38.649957" level="FAIL">No browser is open.</msg>
+<msg time="2026-02-22T15:15:27.457402" level="FAIL">No browser is open.</msg>
 <arg>id=user-name</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="FAIL" start="2026-02-21T14:53:38.648956" elapsed="0.007029">No browser is open.</status>
+<status status="FAIL" start="2026-02-22T15:15:27.455892" elapsed="0.198513">No browser is open.</status>
 </kw>
 <kw name="Sleep" owner="BuiltIn">
 <arg>${DELAY}</arg>
 <doc>Pauses the test executed for the given time.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:38.655985" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:27.654405" elapsed="0.000000"/>
 </kw>
-<status status="FAIL" start="2026-02-21T14:53:38.645940" elapsed="0.010045">No browser is open.</status>
+<status status="FAIL" start="2026-02-22T15:15:27.451935" elapsed="0.202470">No browser is open.</status>
 </kw>
 <test id="s1-s1-t1" name="Invalid Login From CSV" line="10">
-<status status="FAIL" start="2026-02-21T14:53:38.655985" elapsed="0.000000">Parent suite setup failed:
+<status status="FAIL" start="2026-02-22T15:15:27.654405" elapsed="0.000000">Parent suite setup failed:
 No browser is open.</status>
 </test>
 <kw name="Close Website" owner="ecommerce_keywords" type="TEARDOWN">
 <kw name="Sleep" owner="BuiltIn">
-<msg time="2026-02-21T14:53:39.657290" level="INFO">Slept 1 second.</msg>
+<msg time="2026-02-22T15:15:28.660403" level="INFO">Slept 1 second.</msg>
 <arg>${DELAY}</arg>
 <doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-02-21T14:53:38.656957" elapsed="1.000333"/>
+<status status="PASS" start="2026-02-22T15:15:27.655908" elapsed="1.004495"/>
 </kw>
 <kw name="Close Browser" owner="SeleniumLibrary">
 <doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-02-21T14:53:39.657290" elapsed="0.000000"/>
+<status status="PASS" start="2026-02-22T15:15:28.660403" elapsed="0.000000"/>
 </kw>
-<status status="PASS" start="2026-02-21T14:53:38.656957" elapsed="1.000333"/>
+<status status="PASS" start="2026-02-22T15:15:27.655908" elapsed="1.004495"/>
 </kw>
-<status status="FAIL" start="2026-02-21T14:53:38.415435" elapsed="1.241855">Suite setup failed:
+<status status="FAIL" start="2026-02-22T15:15:27.150060" elapsed="1.510343">Suite setup failed:
 No browser is open.</status>
 </suite>
 <suite id="s1-s2" name="01 Login" source="C:\Users\Admin\Desktop\Wipro_Group5_Project-main\Ecommerce\robot-framework\tests\01_login.robot">
@@ -224,13 +224,13 @@ No browser is open.</status>
 <arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
 <arg>sys, selenium.webdriver</arg>
 <doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:39.663303" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:28.664401" elapsed="0.000000"/>
 </kw>
 <kw name="Evaluate" owner="BuiltIn">
 <var>${temp_dir}</var>
 <arg>__import__('tempfile').mkdtemp()</arg>
 <doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:39.663303" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:28.664401" elapsed="0.000000"/>
 </kw>
 <kw name="Create Dictionary" owner="BuiltIn">
 <var>${prefs}</var>
@@ -238,7 +238,7 @@ No browser is open.</status>
 <arg>profile.password_manager_enabled=False</arg>
 <arg>profile.default_content_setting_values.notifications=2</arg>
 <doc>Creates and returns a dictionary based on the given ``items``.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:39.663303" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:28.664401" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
@@ -246,124 +246,124 @@ No browser is open.</status>
 <arg>prefs</arg>
 <arg>${prefs}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:39.663303" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:28.664401" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${incognito}</var>
 <arg>--incognito</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:39.663303" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:28.664401" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${disable_pw}</var>
 <arg>--disable-features=PasswordLeakDetection</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:39.663303" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:28.664401" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${disable_notify}</var>
 <arg>--disable-notifications</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:39.663303" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:28.664401" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${no_first}</var>
 <arg>--no-first-run</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:39.663303" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:28.664401" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${no_default}</var>
 <arg>--no-default-browser-check</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:39.663303" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:28.664401" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${maximize}</var>
 <arg>--start-maximized</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:39.663303" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:28.665907" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${profile}</var>
 <arg>--user-data-dir=${temp_dir}</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:39.663303" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:28.665907" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${incognito}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:39.664629" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:28.665907" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${disable_pw}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:39.664629" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:28.665907" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${disable_notify}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:39.664629" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:28.665907" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${no_first}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:39.664629" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:28.665907" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${no_default}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:39.664629" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:28.665907" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${maximize}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:39.664629" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:28.665907" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${profile}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:39.664629" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:28.665907" elapsed="0.000000"/>
 </kw>
 <kw name="Create Webdriver" owner="SeleniumLibrary">
 <arg>Chrome</arg>
 <arg>options=${options}</arg>
 <doc>Creates an instance of Selenium WebDriver.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:39.664629" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:28.665907" elapsed="0.000000"/>
 </kw>
 <kw name="Go To" owner="SeleniumLibrary">
 <arg>${URL}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:39.664629" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:28.665907" elapsed="0.000000"/>
 </kw>
-<status status="NOT RUN" start="2026-02-21T14:53:39.663303" elapsed="0.001326"/>
+<status status="NOT RUN" start="2026-02-22T15:15:28.664401" elapsed="0.001506"/>
 </branch>
 <branch type="ELSE IF" condition="'${BROWSER}' == 'Edge'">
 <kw name="Open Browser" owner="SeleniumLibrary">
 <arg>${URL}</arg>
 <arg>Edge</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:39.664629" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:28.665907" elapsed="0.000000"/>
 </kw>
 <kw name="Maximize Browser Window" owner="SeleniumLibrary">
 <doc>Maximizes current browser window.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:39.664629" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:28.666913" elapsed="0.000000"/>
 </kw>
-<status status="NOT RUN" start="2026-02-21T14:53:39.664629" elapsed="0.001014"/>
+<status status="NOT RUN" start="2026-02-22T15:15:28.665907" elapsed="0.001006"/>
 </branch>
 <branch type="ELSE IF" condition="'${BROWSER}' == 'Firefox'">
 <kw name="Evaluate" owner="BuiltIn">
@@ -371,62 +371,62 @@ No browser is open.</status>
 <arg>sys.modules['selenium.webdriver'].FirefoxOptions()</arg>
 <arg>sys, selenium.webdriver</arg>
 <doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:39.665643" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:28.666913" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${ff_options}</arg>
 <arg>add_argument</arg>
 <arg>-private</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:39.665643" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:28.666913" elapsed="0.000000"/>
 </kw>
 <kw name="Create Webdriver" owner="SeleniumLibrary">
 <arg>Firefox</arg>
 <arg>options=${ff_options}</arg>
 <doc>Creates an instance of Selenium WebDriver.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:39.665643" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:28.666913" elapsed="0.000000"/>
 </kw>
 <kw name="Go To" owner="SeleniumLibrary">
 <arg>${URL}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:39.665643" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:28.666913" elapsed="0.000000"/>
 </kw>
-<status status="NOT RUN" start="2026-02-21T14:53:39.665643" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:28.666913" elapsed="0.000000"/>
 </branch>
-<status status="PASS" start="2026-02-21T14:53:39.663303" elapsed="0.002340"/>
+<status status="PASS" start="2026-02-22T15:15:28.664401" elapsed="0.002512"/>
 </if>
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
-<msg time="2026-02-21T14:53:39.665643" level="FAIL">No browser is open.</msg>
+<msg time="2026-02-22T15:15:28.666913" level="FAIL">No browser is open.</msg>
 <arg>id=user-name</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="FAIL" start="2026-02-21T14:53:39.665643" elapsed="0.000998">No browser is open.</status>
+<status status="FAIL" start="2026-02-22T15:15:28.666913" elapsed="0.001007">No browser is open.</status>
 </kw>
 <kw name="Sleep" owner="BuiltIn">
 <arg>${DELAY}</arg>
 <doc>Pauses the test executed for the given time.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:39.666641" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:28.667920" elapsed="0.000000"/>
 </kw>
-<status status="FAIL" start="2026-02-21T14:53:39.663303" elapsed="0.003338">No browser is open.</status>
+<status status="FAIL" start="2026-02-22T15:15:28.664401" elapsed="0.003519">No browser is open.</status>
 </kw>
 <test id="s1-s2-t1" name="User Login Successful" line="7">
-<status status="FAIL" start="2026-02-21T14:53:39.667641" elapsed="0.000000">Parent suite setup failed:
+<status status="FAIL" start="2026-02-22T15:15:28.667920" elapsed="0.001000">Parent suite setup failed:
 No browser is open.</status>
 </test>
 <kw name="Close Website" owner="ecommerce_keywords" type="TEARDOWN">
 <kw name="Sleep" owner="BuiltIn">
-<msg time="2026-02-21T14:53:40.669830" level="INFO">Slept 1 second.</msg>
+<msg time="2026-02-22T15:15:29.670368" level="INFO">Slept 1 second.</msg>
 <arg>${DELAY}</arg>
 <doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-02-21T14:53:39.669494" elapsed="1.000336"/>
+<status status="PASS" start="2026-02-22T15:15:28.669920" elapsed="1.000448"/>
 </kw>
 <kw name="Close Browser" owner="SeleniumLibrary">
 <doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-02-21T14:53:40.669830" elapsed="0.001017"/>
+<status status="PASS" start="2026-02-22T15:15:29.670368" elapsed="0.000000"/>
 </kw>
-<status status="PASS" start="2026-02-21T14:53:39.668427" elapsed="1.002420"/>
+<status status="PASS" start="2026-02-22T15:15:28.668920" elapsed="1.001448"/>
 </kw>
-<status status="FAIL" start="2026-02-21T14:53:39.659305" elapsed="1.011542">Suite setup failed:
+<status status="FAIL" start="2026-02-22T15:15:28.662400" elapsed="1.007968">Suite setup failed:
 No browser is open.</status>
 </suite>
 <suite id="s1-s3" name="02 Product" source="C:\Users\Admin\Desktop\Wipro_Group5_Project-main\Ecommerce\robot-framework\tests\02_product.robot">
@@ -438,13 +438,13 @@ No browser is open.</status>
 <arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
 <arg>sys, selenium.webdriver</arg>
 <doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:40.680858" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:29.673505" elapsed="0.000000"/>
 </kw>
 <kw name="Evaluate" owner="BuiltIn">
 <var>${temp_dir}</var>
 <arg>__import__('tempfile').mkdtemp()</arg>
 <doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:40.680858" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:29.673505" elapsed="0.000000"/>
 </kw>
 <kw name="Create Dictionary" owner="BuiltIn">
 <var>${prefs}</var>
@@ -452,7 +452,7 @@ No browser is open.</status>
 <arg>profile.password_manager_enabled=False</arg>
 <arg>profile.default_content_setting_values.notifications=2</arg>
 <doc>Creates and returns a dictionary based on the given ``items``.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:40.681858" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:29.673505" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
@@ -460,124 +460,124 @@ No browser is open.</status>
 <arg>prefs</arg>
 <arg>${prefs}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:40.681858" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:29.673505" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${incognito}</var>
 <arg>--incognito</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:40.681858" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:29.674375" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${disable_pw}</var>
 <arg>--disable-features=PasswordLeakDetection</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:40.681858" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:29.674375" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${disable_notify}</var>
 <arg>--disable-notifications</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:40.681858" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:29.674375" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${no_first}</var>
 <arg>--no-first-run</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:40.681858" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:29.674375" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${no_default}</var>
 <arg>--no-default-browser-check</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:40.681858" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:29.674375" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${maximize}</var>
 <arg>--start-maximized</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:40.681858" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:29.674375" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${profile}</var>
 <arg>--user-data-dir=${temp_dir}</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:40.681858" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:29.674375" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${incognito}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:40.681858" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:29.674375" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${disable_pw}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:40.681858" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:29.674375" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${disable_notify}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:40.681858" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:29.674375" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${no_first}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:40.682854" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:29.674375" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${no_default}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:40.682854" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:29.674375" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${maximize}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:40.682854" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:29.674375" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${profile}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:40.682854" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:29.674375" elapsed="0.000000"/>
 </kw>
 <kw name="Create Webdriver" owner="SeleniumLibrary">
 <arg>Chrome</arg>
 <arg>options=${options}</arg>
 <doc>Creates an instance of Selenium WebDriver.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:40.682854" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:29.674375" elapsed="0.000000"/>
 </kw>
 <kw name="Go To" owner="SeleniumLibrary">
 <arg>${URL}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:40.682854" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:29.674375" elapsed="0.000000"/>
 </kw>
-<status status="NOT RUN" start="2026-02-21T14:53:40.680858" elapsed="0.001996"/>
+<status status="NOT RUN" start="2026-02-22T15:15:29.673505" elapsed="0.000870"/>
 </branch>
 <branch type="ELSE IF" condition="'${BROWSER}' == 'Edge'">
 <kw name="Open Browser" owner="SeleniumLibrary">
 <arg>${URL}</arg>
 <arg>Edge</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:40.682854" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:29.674375" elapsed="0.000000"/>
 </kw>
 <kw name="Maximize Browser Window" owner="SeleniumLibrary">
 <doc>Maximizes current browser window.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:40.682854" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:29.674375" elapsed="0.000000"/>
 </kw>
-<status status="NOT RUN" start="2026-02-21T14:53:40.682854" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:29.674375" elapsed="0.000000"/>
 </branch>
 <branch type="ELSE IF" condition="'${BROWSER}' == 'Firefox'">
 <kw name="Evaluate" owner="BuiltIn">
@@ -585,62 +585,62 @@ No browser is open.</status>
 <arg>sys.modules['selenium.webdriver'].FirefoxOptions()</arg>
 <arg>sys, selenium.webdriver</arg>
 <doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:40.683856" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:29.674375" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${ff_options}</arg>
 <arg>add_argument</arg>
 <arg>-private</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:40.683856" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:29.674375" elapsed="0.000000"/>
 </kw>
 <kw name="Create Webdriver" owner="SeleniumLibrary">
 <arg>Firefox</arg>
 <arg>options=${ff_options}</arg>
 <doc>Creates an instance of Selenium WebDriver.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:40.683856" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:29.675880" elapsed="0.000000"/>
 </kw>
 <kw name="Go To" owner="SeleniumLibrary">
 <arg>${URL}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:40.683856" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:29.675880" elapsed="0.000000"/>
 </kw>
-<status status="NOT RUN" start="2026-02-21T14:53:40.682854" elapsed="0.001002"/>
+<status status="NOT RUN" start="2026-02-22T15:15:29.674375" elapsed="0.001505"/>
 </branch>
-<status status="PASS" start="2026-02-21T14:53:40.680858" elapsed="0.002998"/>
+<status status="PASS" start="2026-02-22T15:15:29.673505" elapsed="0.002375"/>
 </if>
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
-<msg time="2026-02-21T14:53:40.687364" level="FAIL">No browser is open.</msg>
+<msg time="2026-02-22T15:15:29.675880" level="FAIL">No browser is open.</msg>
 <arg>id=user-name</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="FAIL" start="2026-02-21T14:53:40.683856" elapsed="0.003508">No browser is open.</status>
+<status status="FAIL" start="2026-02-22T15:15:29.675880" elapsed="0.000000">No browser is open.</status>
 </kw>
 <kw name="Sleep" owner="BuiltIn">
 <arg>${DELAY}</arg>
 <doc>Pauses the test executed for the given time.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:40.687364" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:29.675880" elapsed="0.001006"/>
 </kw>
-<status status="FAIL" start="2026-02-21T14:53:40.680858" elapsed="0.007514">No browser is open.</status>
+<status status="FAIL" start="2026-02-22T15:15:29.673505" elapsed="0.003381">No browser is open.</status>
 </kw>
 <test id="s1-s3-t1" name="User Can View Product Details" line="7">
-<status status="FAIL" start="2026-02-21T14:53:40.688372" elapsed="0.001004">Parent suite setup failed:
+<status status="FAIL" start="2026-02-22T15:15:29.676886" elapsed="0.000000">Parent suite setup failed:
 No browser is open.</status>
 </test>
 <kw name="Close Website" owner="ecommerce_keywords" type="TEARDOWN">
 <kw name="Sleep" owner="BuiltIn">
-<msg time="2026-02-21T14:53:41.690660" level="INFO">Slept 1 second.</msg>
+<msg time="2026-02-22T15:15:30.678123" level="INFO">Slept 1 second.</msg>
 <arg>${DELAY}</arg>
 <doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-02-21T14:53:40.690372" elapsed="1.000288"/>
+<status status="PASS" start="2026-02-22T15:15:29.677887" elapsed="1.000236"/>
 </kw>
 <kw name="Close Browser" owner="SeleniumLibrary">
 <doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-02-21T14:53:41.690660" elapsed="0.001195"/>
+<status status="PASS" start="2026-02-22T15:15:30.678123" elapsed="0.000000"/>
 </kw>
-<status status="PASS" start="2026-02-21T14:53:40.689376" elapsed="1.002479"/>
+<status status="PASS" start="2026-02-22T15:15:29.677887" elapsed="1.000236"/>
 </kw>
-<status status="FAIL" start="2026-02-21T14:53:40.673860" elapsed="1.017995">Suite setup failed:
+<status status="FAIL" start="2026-02-22T15:15:29.671375" elapsed="1.006748">Suite setup failed:
 No browser is open.</status>
 </suite>
 <suite id="s1-s4" name="03 Add To Cart" source="C:\Users\Admin\Desktop\Wipro_Group5_Project-main\Ecommerce\robot-framework\tests\03_add_to_cart.robot">
@@ -652,13 +652,13 @@ No browser is open.</status>
 <arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
 <arg>sys, selenium.webdriver</arg>
 <doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:41.700714" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:30.684408" elapsed="0.000000"/>
 </kw>
 <kw name="Evaluate" owner="BuiltIn">
 <var>${temp_dir}</var>
 <arg>__import__('tempfile').mkdtemp()</arg>
 <doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:41.701714" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:30.684408" elapsed="0.000000"/>
 </kw>
 <kw name="Create Dictionary" owner="BuiltIn">
 <var>${prefs}</var>
@@ -666,7 +666,7 @@ No browser is open.</status>
 <arg>profile.password_manager_enabled=False</arg>
 <arg>profile.default_content_setting_values.notifications=2</arg>
 <doc>Creates and returns a dictionary based on the given ``items``.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:41.701714" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:30.684408" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
@@ -674,124 +674,124 @@ No browser is open.</status>
 <arg>prefs</arg>
 <arg>${prefs}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:41.701714" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:30.684408" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${incognito}</var>
 <arg>--incognito</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:41.701714" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:30.684408" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${disable_pw}</var>
 <arg>--disable-features=PasswordLeakDetection</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:41.701714" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:30.684408" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${disable_notify}</var>
 <arg>--disable-notifications</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:41.701714" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:30.684408" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${no_first}</var>
 <arg>--no-first-run</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:41.701714" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:30.684408" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${no_default}</var>
 <arg>--no-default-browser-check</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:41.702718" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:30.684408" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${maximize}</var>
 <arg>--start-maximized</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:41.702718" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:30.684408" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${profile}</var>
 <arg>--user-data-dir=${temp_dir}</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:41.702718" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:30.684408" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${incognito}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:41.702718" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:30.684408" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${disable_pw}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:41.702718" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:30.684408" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${disable_notify}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:41.702718" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:30.684408" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${no_first}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:41.703718" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:30.684408" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${no_default}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:41.703718" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:30.684408" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${maximize}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:41.703718" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:30.684408" elapsed="0.001505"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${profile}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:41.703718" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:30.685913" elapsed="0.000000"/>
 </kw>
 <kw name="Create Webdriver" owner="SeleniumLibrary">
 <arg>Chrome</arg>
 <arg>options=${options}</arg>
 <doc>Creates an instance of Selenium WebDriver.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:41.703718" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:30.685913" elapsed="0.000000"/>
 </kw>
 <kw name="Go To" owner="SeleniumLibrary">
 <arg>${URL}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:41.703718" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:30.685913" elapsed="0.000000"/>
 </kw>
-<status status="NOT RUN" start="2026-02-21T14:53:41.700714" elapsed="0.003004"/>
+<status status="NOT RUN" start="2026-02-22T15:15:30.684408" elapsed="0.001505"/>
 </branch>
 <branch type="ELSE IF" condition="'${BROWSER}' == 'Edge'">
 <kw name="Open Browser" owner="SeleniumLibrary">
 <arg>${URL}</arg>
 <arg>Edge</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:41.704717" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:30.685913" elapsed="0.000000"/>
 </kw>
 <kw name="Maximize Browser Window" owner="SeleniumLibrary">
 <doc>Maximizes current browser window.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:41.704717" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:30.685913" elapsed="0.000000"/>
 </kw>
-<status status="NOT RUN" start="2026-02-21T14:53:41.703718" elapsed="0.000999"/>
+<status status="NOT RUN" start="2026-02-22T15:15:30.685913" elapsed="0.000000"/>
 </branch>
 <branch type="ELSE IF" condition="'${BROWSER}' == 'Firefox'">
 <kw name="Evaluate" owner="BuiltIn">
@@ -799,62 +799,62 @@ No browser is open.</status>
 <arg>sys.modules['selenium.webdriver'].FirefoxOptions()</arg>
 <arg>sys, selenium.webdriver</arg>
 <doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:41.704717" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:30.685913" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${ff_options}</arg>
 <arg>add_argument</arg>
 <arg>-private</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:41.704717" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:30.685913" elapsed="0.000000"/>
 </kw>
 <kw name="Create Webdriver" owner="SeleniumLibrary">
 <arg>Firefox</arg>
 <arg>options=${ff_options}</arg>
 <doc>Creates an instance of Selenium WebDriver.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:41.704717" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:30.685913" elapsed="0.000000"/>
 </kw>
 <kw name="Go To" owner="SeleniumLibrary">
 <arg>${URL}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:41.704717" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:30.685913" elapsed="0.000000"/>
 </kw>
-<status status="NOT RUN" start="2026-02-21T14:53:41.704717" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:30.685913" elapsed="0.000000"/>
 </branch>
-<status status="PASS" start="2026-02-21T14:53:41.700714" elapsed="0.004003"/>
+<status status="PASS" start="2026-02-22T15:15:30.684408" elapsed="0.001505"/>
 </if>
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
-<msg time="2026-02-21T14:53:41.705717" level="FAIL">No browser is open.</msg>
+<msg time="2026-02-22T15:15:30.686919" level="FAIL">No browser is open.</msg>
 <arg>id=user-name</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="FAIL" start="2026-02-21T14:53:41.705717" elapsed="0.000998">No browser is open.</status>
+<status status="FAIL" start="2026-02-22T15:15:30.685913" elapsed="0.001006">No browser is open.</status>
 </kw>
 <kw name="Sleep" owner="BuiltIn">
 <arg>${DELAY}</arg>
 <doc>Pauses the test executed for the given time.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:41.706715" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:30.686919" elapsed="0.000000"/>
 </kw>
-<status status="FAIL" start="2026-02-21T14:53:41.700714" elapsed="0.006001">No browser is open.</status>
+<status status="FAIL" start="2026-02-22T15:15:30.684408" elapsed="0.002511">No browser is open.</status>
 </kw>
 <test id="s1-s4-t1" name="User Can Add Four Products To Cart" line="7">
-<status status="FAIL" start="2026-02-21T14:53:41.706715" elapsed="0.000999">Parent suite setup failed:
+<status status="FAIL" start="2026-02-22T15:15:30.686919" elapsed="0.001004">Parent suite setup failed:
 No browser is open.</status>
 </test>
 <kw name="Close Website" owner="ecommerce_keywords" type="TEARDOWN">
 <kw name="Sleep" owner="BuiltIn">
-<msg time="2026-02-21T14:53:42.708354" level="INFO">Slept 1 second.</msg>
+<msg time="2026-02-22T15:15:31.689347" level="INFO">Slept 1 second.</msg>
 <arg>${DELAY}</arg>
 <doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-02-21T14:53:41.707714" elapsed="1.000640"/>
+<status status="PASS" start="2026-02-22T15:15:30.688924" elapsed="1.000423"/>
 </kw>
 <kw name="Close Browser" owner="SeleniumLibrary">
 <doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-02-21T14:53:42.708354" elapsed="0.000000"/>
+<status status="PASS" start="2026-02-22T15:15:31.689347" elapsed="0.000000"/>
 </kw>
-<status status="PASS" start="2026-02-21T14:53:41.707714" elapsed="1.000640"/>
+<status status="PASS" start="2026-02-22T15:15:30.687923" elapsed="1.001424"/>
 </kw>
-<status status="FAIL" start="2026-02-21T14:53:41.694802" elapsed="1.013552">Suite setup failed:
+<status status="FAIL" start="2026-02-22T15:15:30.680413" elapsed="1.008934">Suite setup failed:
 No browser is open.</status>
 </suite>
 <suite id="s1-s5" name="04 Update Cart" source="C:\Users\Admin\Desktop\Wipro_Group5_Project-main\Ecommerce\robot-framework\tests\04_update_cart.robot">
@@ -866,13 +866,13 @@ No browser is open.</status>
 <arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
 <arg>sys, selenium.webdriver</arg>
 <doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:42.713714" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:31.694354" elapsed="0.000000"/>
 </kw>
 <kw name="Evaluate" owner="BuiltIn">
 <var>${temp_dir}</var>
 <arg>__import__('tempfile').mkdtemp()</arg>
 <doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:42.713714" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:31.694354" elapsed="0.000000"/>
 </kw>
 <kw name="Create Dictionary" owner="BuiltIn">
 <var>${prefs}</var>
@@ -880,7 +880,7 @@ No browser is open.</status>
 <arg>profile.password_manager_enabled=False</arg>
 <arg>profile.default_content_setting_values.notifications=2</arg>
 <doc>Creates and returns a dictionary based on the given ``items``.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:42.713714" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:31.694354" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
@@ -888,124 +888,124 @@ No browser is open.</status>
 <arg>prefs</arg>
 <arg>${prefs}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:42.713714" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:31.694354" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${incognito}</var>
 <arg>--incognito</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:42.713714" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:31.694354" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${disable_pw}</var>
 <arg>--disable-features=PasswordLeakDetection</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:42.713714" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:31.694354" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${disable_notify}</var>
 <arg>--disable-notifications</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:42.713714" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:31.694354" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${no_first}</var>
 <arg>--no-first-run</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:42.713714" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:31.694354" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${no_default}</var>
 <arg>--no-default-browser-check</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:42.714716" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:31.694354" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${maximize}</var>
 <arg>--start-maximized</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:42.714716" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:31.694354" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${profile}</var>
 <arg>--user-data-dir=${temp_dir}</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:42.714716" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:31.694354" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${incognito}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:42.714716" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:31.694354" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${disable_pw}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:42.714716" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:31.694354" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${disable_notify}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:42.714716" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:31.694354" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${no_first}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:42.714716" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:31.694354" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${no_default}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:42.714716" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:31.694354" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${maximize}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:42.714716" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:31.694354" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${profile}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:42.714716" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:31.694354" elapsed="0.000000"/>
 </kw>
 <kw name="Create Webdriver" owner="SeleniumLibrary">
 <arg>Chrome</arg>
 <arg>options=${options}</arg>
 <doc>Creates an instance of Selenium WebDriver.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:42.714716" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:31.695861" elapsed="0.000000"/>
 </kw>
 <kw name="Go To" owner="SeleniumLibrary">
 <arg>${URL}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:42.714716" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:31.695861" elapsed="0.000000"/>
 </kw>
-<status status="NOT RUN" start="2026-02-21T14:53:42.713714" elapsed="0.001002"/>
+<status status="NOT RUN" start="2026-02-22T15:15:31.694354" elapsed="0.001507"/>
 </branch>
 <branch type="ELSE IF" condition="'${BROWSER}' == 'Edge'">
 <kw name="Open Browser" owner="SeleniumLibrary">
 <arg>${URL}</arg>
 <arg>Edge</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:42.714716" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:31.695861" elapsed="0.000000"/>
 </kw>
 <kw name="Maximize Browser Window" owner="SeleniumLibrary">
 <doc>Maximizes current browser window.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:42.714716" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:31.695861" elapsed="0.000000"/>
 </kw>
-<status status="NOT RUN" start="2026-02-21T14:53:42.714716" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:31.695861" elapsed="0.000000"/>
 </branch>
 <branch type="ELSE IF" condition="'${BROWSER}' == 'Firefox'">
 <kw name="Evaluate" owner="BuiltIn">
@@ -1013,62 +1013,62 @@ No browser is open.</status>
 <arg>sys.modules['selenium.webdriver'].FirefoxOptions()</arg>
 <arg>sys, selenium.webdriver</arg>
 <doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:42.715715" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:31.695861" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${ff_options}</arg>
 <arg>add_argument</arg>
 <arg>-private</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:42.715715" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:31.695861" elapsed="0.000000"/>
 </kw>
 <kw name="Create Webdriver" owner="SeleniumLibrary">
 <arg>Firefox</arg>
 <arg>options=${ff_options}</arg>
 <doc>Creates an instance of Selenium WebDriver.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:42.715715" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:31.695861" elapsed="0.000000"/>
 </kw>
 <kw name="Go To" owner="SeleniumLibrary">
 <arg>${URL}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:42.715715" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:31.695861" elapsed="0.000000"/>
 </kw>
-<status status="NOT RUN" start="2026-02-21T14:53:42.714716" elapsed="0.000999"/>
+<status status="NOT RUN" start="2026-02-22T15:15:31.695861" elapsed="0.001006"/>
 </branch>
-<status status="PASS" start="2026-02-21T14:53:42.713714" elapsed="0.002001"/>
+<status status="PASS" start="2026-02-22T15:15:31.694354" elapsed="0.002513"/>
 </if>
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
-<msg time="2026-02-21T14:53:42.715715" level="FAIL">No browser is open.</msg>
+<msg time="2026-02-22T15:15:31.696867" level="FAIL">No browser is open.</msg>
 <arg>id=user-name</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="FAIL" start="2026-02-21T14:53:42.715715" elapsed="0.001001">No browser is open.</status>
+<status status="FAIL" start="2026-02-22T15:15:31.696867" elapsed="0.000000">No browser is open.</status>
 </kw>
 <kw name="Sleep" owner="BuiltIn">
 <arg>${DELAY}</arg>
 <doc>Pauses the test executed for the given time.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:42.716716" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:31.697868" elapsed="0.000000"/>
 </kw>
-<status status="FAIL" start="2026-02-21T14:53:42.713714" elapsed="0.003002">No browser is open.</status>
+<status status="FAIL" start="2026-02-22T15:15:31.693355" elapsed="0.004513">No browser is open.</status>
 </kw>
 <test id="s1-s5-t1" name="User Can Remove Product From Cart" line="7">
-<status status="FAIL" start="2026-02-21T14:53:42.716716" elapsed="0.001000">Parent suite setup failed:
+<status status="FAIL" start="2026-02-22T15:15:31.697868" elapsed="0.001006">Parent suite setup failed:
 No browser is open.</status>
 </test>
 <kw name="Close Website" owner="ecommerce_keywords" type="TEARDOWN">
 <kw name="Sleep" owner="BuiltIn">
-<msg time="2026-02-21T14:53:43.720177" level="INFO">Slept 1 second.</msg>
+<msg time="2026-02-22T15:15:32.700205" level="INFO">Slept 1 second.</msg>
 <arg>${DELAY}</arg>
 <doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-02-21T14:53:42.718716" elapsed="1.001461"/>
+<status status="PASS" start="2026-02-22T15:15:31.698874" elapsed="1.001331"/>
 </kw>
 <kw name="Close Browser" owner="SeleniumLibrary">
 <doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-02-21T14:53:43.720177" elapsed="0.000000"/>
+<status status="PASS" start="2026-02-22T15:15:32.700205" elapsed="0.000000"/>
 </kw>
-<status status="PASS" start="2026-02-21T14:53:42.718716" elapsed="1.001461"/>
+<status status="PASS" start="2026-02-22T15:15:31.698874" elapsed="1.001331"/>
 </kw>
-<status status="FAIL" start="2026-02-21T14:53:42.709716" elapsed="1.010461">Suite setup failed:
+<status status="FAIL" start="2026-02-22T15:15:31.690354" elapsed="1.009851">Suite setup failed:
 No browser is open.</status>
 </suite>
 <suite id="s1-s6" name="05 Logout" source="C:\Users\Admin\Desktop\Wipro_Group5_Project-main\Ecommerce\robot-framework\tests\05_logout.robot">
@@ -1080,13 +1080,13 @@ No browser is open.</status>
 <arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
 <arg>sys, selenium.webdriver</arg>
 <doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:43.735185" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:32.704214" elapsed="0.001507"/>
 </kw>
 <kw name="Evaluate" owner="BuiltIn">
 <var>${temp_dir}</var>
 <arg>__import__('tempfile').mkdtemp()</arg>
 <doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:43.735185" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:32.705721" elapsed="0.000000"/>
 </kw>
 <kw name="Create Dictionary" owner="BuiltIn">
 <var>${prefs}</var>
@@ -1094,7 +1094,7 @@ No browser is open.</status>
 <arg>profile.password_manager_enabled=False</arg>
 <arg>profile.default_content_setting_values.notifications=2</arg>
 <doc>Creates and returns a dictionary based on the given ``items``.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:43.735185" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:32.705721" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
@@ -1102,124 +1102,124 @@ No browser is open.</status>
 <arg>prefs</arg>
 <arg>${prefs}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:43.735185" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:32.705721" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${incognito}</var>
 <arg>--incognito</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:43.735185" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:32.705721" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${disable_pw}</var>
 <arg>--disable-features=PasswordLeakDetection</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:43.735185" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:32.705721" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${disable_notify}</var>
 <arg>--disable-notifications</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:43.735185" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:32.705721" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${no_first}</var>
 <arg>--no-first-run</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:43.735185" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:32.705721" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${no_default}</var>
 <arg>--no-default-browser-check</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:43.736185" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:32.705721" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${maximize}</var>
 <arg>--start-maximized</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:43.736185" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:32.705721" elapsed="0.000000"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
 <var>${profile}</var>
 <arg>--user-data-dir=${temp_dir}</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:43.736185" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:32.705721" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${incognito}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:43.736185" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:32.705721" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${disable_pw}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:43.736185" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:32.705721" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${disable_notify}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:43.736185" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:32.705721" elapsed="0.001008"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${no_first}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:43.736185" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:32.706729" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${no_default}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:43.736185" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:32.706729" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${maximize}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:43.736185" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:32.706729" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${options}</arg>
 <arg>add_argument</arg>
 <arg>${profile}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:43.736185" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:32.706729" elapsed="0.000000"/>
 </kw>
 <kw name="Create Webdriver" owner="SeleniumLibrary">
 <arg>Chrome</arg>
 <arg>options=${options}</arg>
 <doc>Creates an instance of Selenium WebDriver.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:43.736185" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:32.706729" elapsed="0.000000"/>
 </kw>
 <kw name="Go To" owner="SeleniumLibrary">
 <arg>${URL}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:43.736185" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:32.706729" elapsed="0.000000"/>
 </kw>
-<status status="NOT RUN" start="2026-02-21T14:53:43.735185" elapsed="0.001000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:32.704214" elapsed="0.002515"/>
 </branch>
 <branch type="ELSE IF" condition="'${BROWSER}' == 'Edge'">
 <kw name="Open Browser" owner="SeleniumLibrary">
 <arg>${URL}</arg>
 <arg>Edge</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:43.736185" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:32.709742" elapsed="0.000000"/>
 </kw>
 <kw name="Maximize Browser Window" owner="SeleniumLibrary">
 <doc>Maximizes current browser window.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:43.736185" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:32.709742" elapsed="0.000000"/>
 </kw>
-<status status="NOT RUN" start="2026-02-21T14:53:43.736185" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:32.706729" elapsed="0.003013"/>
 </branch>
 <branch type="ELSE IF" condition="'${BROWSER}' == 'Firefox'">
 <kw name="Evaluate" owner="BuiltIn">
@@ -1227,514 +1227,43 @@ No browser is open.</status>
 <arg>sys.modules['selenium.webdriver'].FirefoxOptions()</arg>
 <arg>sys, selenium.webdriver</arg>
 <doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:43.737189" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:32.709742" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${ff_options}</arg>
 <arg>add_argument</arg>
 <arg>-private</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:43.737189" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:32.709742" elapsed="0.000000"/>
 </kw>
 <kw name="Create Webdriver" owner="SeleniumLibrary">
 <arg>Firefox</arg>
 <arg>options=${ff_options}</arg>
 <doc>Creates an instance of Selenium WebDriver.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:43.737189" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:32.709742" elapsed="0.000000"/>
 </kw>
 <kw name="Go To" owner="SeleniumLibrary">
 <arg>${URL}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:43.737189" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:32.709742" elapsed="0.000000"/>
 </kw>
-<status status="NOT RUN" start="2026-02-21T14:53:43.736185" elapsed="0.001004"/>
+<status status="NOT RUN" start="2026-02-22T15:15:32.709742" elapsed="0.000000"/>
 </branch>
-<status status="PASS" start="2026-02-21T14:53:43.735185" elapsed="0.002004"/>
+<status status="PASS" start="2026-02-22T15:15:32.704214" elapsed="0.005528"/>
 </if>
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
-<msg time="2026-02-21T14:53:43.737189" level="FAIL">No browser is open.</msg>
+<msg time="2026-02-22T15:15:32.710742" level="FAIL">No browser is open.</msg>
 <arg>id=user-name</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="FAIL" start="2026-02-21T14:53:43.737189" elapsed="0.001000">No browser is open.</status>
+<status status="FAIL" start="2026-02-22T15:15:32.709742" elapsed="0.001997">No browser is open.</status>
 </kw>
 <kw name="Sleep" owner="BuiltIn">
 <arg>${DELAY}</arg>
 <doc>Pauses the test executed for the given time.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:43.738189" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-02-22T15:15:32.711739" elapsed="0.000000"/>
 </kw>
-<status status="FAIL" start="2026-02-21T14:53:43.735185" elapsed="0.003004">No browser is open.</status>
+<status status="FAIL" start="2026-02-22T15:15:32.704214" elapsed="0.007525">No browser is open.</status>
 </kw>
 <test id="s1-s6-t1" name="User Logout And Session Validation" line="7">
-<status status="FAIL" start="2026-02-21T14:53:43.738189" elapsed="0.000000">Parent suite setup failed:
-No browser is open.</status>
-</test>
-<kw name="Close Website" owner="ecommerce_keywords" type="TEARDOWN">
-<kw name="Sleep" owner="BuiltIn">
-<msg time="2026-02-21T14:53:44.739811" level="INFO">Slept 1 second.</msg>
-<arg>${DELAY}</arg>
-<doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-02-21T14:53:43.739187" elapsed="1.000624"/>
-</kw>
-<kw name="Close Browser" owner="SeleniumLibrary">
-<doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-02-21T14:53:44.739811" elapsed="0.001036"/>
-</kw>
-<status status="PASS" start="2026-02-21T14:53:43.739187" elapsed="1.001660"/>
-</kw>
-<status status="FAIL" start="2026-02-21T14:53:43.729185" elapsed="1.011662">Suite setup failed:
-No browser is open.</status>
-</suite>
-<suite id="s1-s7" name="06 Remove From Empty Cart" source="C:\Users\Admin\Desktop\Wipro_Group5_Project-main\Ecommerce\robot-framework\tests\06_remove_from_empty_cart.robot">
-<kw name="Open Website" owner="ecommerce_keywords" type="SETUP">
-<if>
-<branch type="IF" condition="'${BROWSER}' == 'Chrome'">
-<kw name="Evaluate" owner="BuiltIn">
-<var>${options}</var>
-<arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
-<arg>sys, selenium.webdriver</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:44.777838" elapsed="0.000000"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<var>${temp_dir}</var>
-<arg>__import__('tempfile').mkdtemp()</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:44.777838" elapsed="0.014516"/>
-</kw>
-<kw name="Create Dictionary" owner="BuiltIn">
-<var>${prefs}</var>
-<arg>credentials_enable_service=False</arg>
-<arg>profile.password_manager_enabled=False</arg>
-<arg>profile.default_content_setting_values.notifications=2</arg>
-<doc>Creates and returns a dictionary based on the given ``items``.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:44.792354" elapsed="0.000000"/>
-</kw>
-<kw name="Call Method" owner="BuiltIn">
-<arg>${options}</arg>
-<arg>add_experimental_option</arg>
-<arg>prefs</arg>
-<arg>${prefs}</arg>
-<doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:44.793354" elapsed="0.000000"/>
-</kw>
-<kw name="Set Variable" owner="BuiltIn">
-<var>${incognito}</var>
-<arg>--incognito</arg>
-<doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:44.793354" elapsed="0.000000"/>
-</kw>
-<kw name="Set Variable" owner="BuiltIn">
-<var>${disable_pw}</var>
-<arg>--disable-features=PasswordLeakDetection</arg>
-<doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:44.793354" elapsed="0.000000"/>
-</kw>
-<kw name="Set Variable" owner="BuiltIn">
-<var>${disable_notify}</var>
-<arg>--disable-notifications</arg>
-<doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:44.793354" elapsed="0.000000"/>
-</kw>
-<kw name="Set Variable" owner="BuiltIn">
-<var>${no_first}</var>
-<arg>--no-first-run</arg>
-<doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:44.793354" elapsed="0.000000"/>
-</kw>
-<kw name="Set Variable" owner="BuiltIn">
-<var>${no_default}</var>
-<arg>--no-default-browser-check</arg>
-<doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:44.793354" elapsed="0.000000"/>
-</kw>
-<kw name="Set Variable" owner="BuiltIn">
-<var>${maximize}</var>
-<arg>--start-maximized</arg>
-<doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:44.793354" elapsed="0.000000"/>
-</kw>
-<kw name="Set Variable" owner="BuiltIn">
-<var>${profile}</var>
-<arg>--user-data-dir=${temp_dir}</arg>
-<doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:44.793354" elapsed="0.000000"/>
-</kw>
-<kw name="Call Method" owner="BuiltIn">
-<arg>${options}</arg>
-<arg>add_argument</arg>
-<arg>${incognito}</arg>
-<doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:44.793354" elapsed="0.000000"/>
-</kw>
-<kw name="Call Method" owner="BuiltIn">
-<arg>${options}</arg>
-<arg>add_argument</arg>
-<arg>${disable_pw}</arg>
-<doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:44.793354" elapsed="0.000000"/>
-</kw>
-<kw name="Call Method" owner="BuiltIn">
-<arg>${options}</arg>
-<arg>add_argument</arg>
-<arg>${disable_notify}</arg>
-<doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:44.793354" elapsed="0.000000"/>
-</kw>
-<kw name="Call Method" owner="BuiltIn">
-<arg>${options}</arg>
-<arg>add_argument</arg>
-<arg>${no_first}</arg>
-<doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:44.793354" elapsed="0.000000"/>
-</kw>
-<kw name="Call Method" owner="BuiltIn">
-<arg>${options}</arg>
-<arg>add_argument</arg>
-<arg>${no_default}</arg>
-<doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:44.793354" elapsed="0.000000"/>
-</kw>
-<kw name="Call Method" owner="BuiltIn">
-<arg>${options}</arg>
-<arg>add_argument</arg>
-<arg>${maximize}</arg>
-<doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:44.793354" elapsed="0.000000"/>
-</kw>
-<kw name="Call Method" owner="BuiltIn">
-<arg>${options}</arg>
-<arg>add_argument</arg>
-<arg>${profile}</arg>
-<doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:44.794353" elapsed="0.000000"/>
-</kw>
-<kw name="Create Webdriver" owner="SeleniumLibrary">
-<arg>Chrome</arg>
-<arg>options=${options}</arg>
-<doc>Creates an instance of Selenium WebDriver.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:44.794353" elapsed="0.000000"/>
-</kw>
-<kw name="Go To" owner="SeleniumLibrary">
-<arg>${URL}</arg>
-<doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:44.794353" elapsed="0.000000"/>
-</kw>
-<status status="NOT RUN" start="2026-02-21T14:53:44.777838" elapsed="0.016515"/>
-</branch>
-<branch type="ELSE IF" condition="'${BROWSER}' == 'Edge'">
-<kw name="Open Browser" owner="SeleniumLibrary">
-<arg>${URL}</arg>
-<arg>Edge</arg>
-<doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:44.794353" elapsed="0.000000"/>
-</kw>
-<kw name="Maximize Browser Window" owner="SeleniumLibrary">
-<doc>Maximizes current browser window.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:44.795354" elapsed="0.000000"/>
-</kw>
-<status status="NOT RUN" start="2026-02-21T14:53:44.794353" elapsed="0.001001"/>
-</branch>
-<branch type="ELSE IF" condition="'${BROWSER}' == 'Firefox'">
-<kw name="Evaluate" owner="BuiltIn">
-<var>${ff_options}</var>
-<arg>sys.modules['selenium.webdriver'].FirefoxOptions()</arg>
-<arg>sys, selenium.webdriver</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:44.795354" elapsed="0.000000"/>
-</kw>
-<kw name="Call Method" owner="BuiltIn">
-<arg>${ff_options}</arg>
-<arg>add_argument</arg>
-<arg>-private</arg>
-<doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:44.795354" elapsed="0.000000"/>
-</kw>
-<kw name="Create Webdriver" owner="SeleniumLibrary">
-<arg>Firefox</arg>
-<arg>options=${ff_options}</arg>
-<doc>Creates an instance of Selenium WebDriver.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:44.795354" elapsed="0.000000"/>
-</kw>
-<kw name="Go To" owner="SeleniumLibrary">
-<arg>${URL}</arg>
-<doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:44.795354" elapsed="0.000000"/>
-</kw>
-<status status="NOT RUN" start="2026-02-21T14:53:44.795354" elapsed="0.000000"/>
-</branch>
-<status status="PASS" start="2026-02-21T14:53:44.777838" elapsed="0.017516"/>
-</if>
-<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
-<msg time="2026-02-21T14:53:44.795354" level="INFO">Cannot capture screenshot because no browser is open.</msg>
-<msg time="2026-02-21T14:53:44.795354" level="FAIL">No browser is open.</msg>
-<arg>id=user-name</arg>
-<arg>timeout=10s</arg>
-<doc>Waits until the element ``locator`` is visible.</doc>
-<status status="FAIL" start="2026-02-21T14:53:44.795354" elapsed="0.001001">No browser is open.</status>
-</kw>
-<kw name="Sleep" owner="BuiltIn">
-<arg>${DELAY}</arg>
-<doc>Pauses the test executed for the given time.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:44.796355" elapsed="0.000000"/>
-</kw>
-<status status="FAIL" start="2026-02-21T14:53:44.777838" elapsed="0.018517">No browser is open.</status>
-</kw>
-<test id="s1-s7-t1" name="Remove From Empty Cart Should Fail" line="9">
-<status status="FAIL" start="2026-02-21T14:53:44.796355" elapsed="0.000998">Parent suite setup failed:
-No browser is open.</status>
-</test>
-<kw name="Close Website" owner="ecommerce_keywords" type="TEARDOWN">
-<kw name="Sleep" owner="BuiltIn">
-<msg time="2026-02-21T14:53:45.800204" level="INFO">Slept 1 second.</msg>
-<arg>${DELAY}</arg>
-<doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-02-21T14:53:44.798360" elapsed="1.001844"/>
-</kw>
-<kw name="Close Browser" owner="SeleniumLibrary">
-<doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-02-21T14:53:45.800204" elapsed="0.000000"/>
-</kw>
-<status status="PASS" start="2026-02-21T14:53:44.797353" elapsed="1.002851"/>
-</kw>
-<status status="FAIL" start="2026-02-21T14:53:44.742841" elapsed="1.057363">Suite setup failed:
-No browser is open.</status>
-</suite>
-<suite id="s1-s8" name="07 Checkout" source="C:\Users\Admin\Desktop\Wipro_Group5_Project-main\Ecommerce\robot-framework\tests\07_checkout.robot">
-<kw name="Open Website" owner="ecommerce_keywords" type="SETUP">
-<if>
-<branch type="IF" condition="'${BROWSER}' == 'Chrome'">
-<kw name="Evaluate" owner="BuiltIn">
-<var>${options}</var>
-<arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
-<arg>sys, selenium.webdriver</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:45.808922" elapsed="0.000000"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<var>${temp_dir}</var>
-<arg>__import__('tempfile').mkdtemp()</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:45.808922" elapsed="0.000000"/>
-</kw>
-<kw name="Create Dictionary" owner="BuiltIn">
-<var>${prefs}</var>
-<arg>credentials_enable_service=False</arg>
-<arg>profile.password_manager_enabled=False</arg>
-<arg>profile.default_content_setting_values.notifications=2</arg>
-<doc>Creates and returns a dictionary based on the given ``items``.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:45.808922" elapsed="0.000000"/>
-</kw>
-<kw name="Call Method" owner="BuiltIn">
-<arg>${options}</arg>
-<arg>add_experimental_option</arg>
-<arg>prefs</arg>
-<arg>${prefs}</arg>
-<doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:45.808922" elapsed="0.000000"/>
-</kw>
-<kw name="Set Variable" owner="BuiltIn">
-<var>${incognito}</var>
-<arg>--incognito</arg>
-<doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:45.808922" elapsed="0.000000"/>
-</kw>
-<kw name="Set Variable" owner="BuiltIn">
-<var>${disable_pw}</var>
-<arg>--disable-features=PasswordLeakDetection</arg>
-<doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:45.808922" elapsed="0.000000"/>
-</kw>
-<kw name="Set Variable" owner="BuiltIn">
-<var>${disable_notify}</var>
-<arg>--disable-notifications</arg>
-<doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:45.808922" elapsed="0.000000"/>
-</kw>
-<kw name="Set Variable" owner="BuiltIn">
-<var>${no_first}</var>
-<arg>--no-first-run</arg>
-<doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:45.808922" elapsed="0.000000"/>
-</kw>
-<kw name="Set Variable" owner="BuiltIn">
-<var>${no_default}</var>
-<arg>--no-default-browser-check</arg>
-<doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:45.808922" elapsed="0.000000"/>
-</kw>
-<kw name="Set Variable" owner="BuiltIn">
-<var>${maximize}</var>
-<arg>--start-maximized</arg>
-<doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:45.808922" elapsed="0.000000"/>
-</kw>
-<kw name="Set Variable" owner="BuiltIn">
-<var>${profile}</var>
-<arg>--user-data-dir=${temp_dir}</arg>
-<doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:45.809924" elapsed="0.000000"/>
-</kw>
-<kw name="Call Method" owner="BuiltIn">
-<arg>${options}</arg>
-<arg>add_argument</arg>
-<arg>${incognito}</arg>
-<doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:45.809924" elapsed="0.000000"/>
-</kw>
-<kw name="Call Method" owner="BuiltIn">
-<arg>${options}</arg>
-<arg>add_argument</arg>
-<arg>${disable_pw}</arg>
-<doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:45.809924" elapsed="0.000000"/>
-</kw>
-<kw name="Call Method" owner="BuiltIn">
-<arg>${options}</arg>
-<arg>add_argument</arg>
-<arg>${disable_notify}</arg>
-<doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:45.809924" elapsed="0.000000"/>
-</kw>
-<kw name="Call Method" owner="BuiltIn">
-<arg>${options}</arg>
-<arg>add_argument</arg>
-<arg>${no_first}</arg>
-<doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:45.810922" elapsed="0.000000"/>
-</kw>
-<kw name="Call Method" owner="BuiltIn">
-<arg>${options}</arg>
-<arg>add_argument</arg>
-<arg>${no_default}</arg>
-<doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:45.810922" elapsed="0.000000"/>
-</kw>
-<kw name="Call Method" owner="BuiltIn">
-<arg>${options}</arg>
-<arg>add_argument</arg>
-<arg>${maximize}</arg>
-<doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:45.811924" elapsed="0.000000"/>
-</kw>
-<kw name="Call Method" owner="BuiltIn">
-<arg>${options}</arg>
-<arg>add_argument</arg>
-<arg>${profile}</arg>
-<doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:45.811924" elapsed="0.000000"/>
-</kw>
-<kw name="Create Webdriver" owner="SeleniumLibrary">
-<arg>Chrome</arg>
-<arg>options=${options}</arg>
-<doc>Creates an instance of Selenium WebDriver.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:45.811924" elapsed="0.000000"/>
-</kw>
-<kw name="Go To" owner="SeleniumLibrary">
-<arg>${URL}</arg>
-<doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:45.812924" elapsed="0.000000"/>
-</kw>
-<status status="NOT RUN" start="2026-02-21T14:53:45.808922" elapsed="0.004002"/>
-</branch>
-<branch type="ELSE IF" condition="'${BROWSER}' == 'Edge'">
-<kw name="Open Browser" owner="SeleniumLibrary">
-<arg>${URL}</arg>
-<arg>Edge</arg>
-<doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:45.812924" elapsed="0.000000"/>
-</kw>
-<kw name="Maximize Browser Window" owner="SeleniumLibrary">
-<doc>Maximizes current browser window.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:45.812924" elapsed="0.000000"/>
-</kw>
-<status status="NOT RUN" start="2026-02-21T14:53:45.812924" elapsed="0.000000"/>
-</branch>
-<branch type="ELSE IF" condition="'${BROWSER}' == 'Firefox'">
-<kw name="Evaluate" owner="BuiltIn">
-<var>${ff_options}</var>
-<arg>sys.modules['selenium.webdriver'].FirefoxOptions()</arg>
-<arg>sys, selenium.webdriver</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:45.812924" elapsed="0.000000"/>
-</kw>
-<kw name="Call Method" owner="BuiltIn">
-<arg>${ff_options}</arg>
-<arg>add_argument</arg>
-<arg>-private</arg>
-<doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:45.812924" elapsed="0.000000"/>
-</kw>
-<kw name="Create Webdriver" owner="SeleniumLibrary">
-<arg>Firefox</arg>
-<arg>options=${ff_options}</arg>
-<doc>Creates an instance of Selenium WebDriver.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:45.813924" elapsed="0.000000"/>
-</kw>
-<kw name="Go To" owner="SeleniumLibrary">
-<arg>${URL}</arg>
-<doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:45.813924" elapsed="0.000000"/>
-</kw>
-<status status="NOT RUN" start="2026-02-21T14:53:45.812924" elapsed="0.001000"/>
-</branch>
-<status status="PASS" start="2026-02-21T14:53:45.808922" elapsed="0.005002"/>
-</if>
-<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
-<msg time="2026-02-21T14:53:45.813924" level="FAIL">No browser is open.</msg>
-<arg>id=user-name</arg>
-<arg>timeout=10s</arg>
-<doc>Waits until the element ``locator`` is visible.</doc>
-<status status="FAIL" start="2026-02-21T14:53:45.813924" elapsed="0.000999">No browser is open.</status>
-</kw>
-<kw name="Sleep" owner="BuiltIn">
-<arg>${DELAY}</arg>
-<doc>Pauses the test executed for the given time.</doc>
-<status status="NOT RUN" start="2026-02-21T14:53:45.814923" elapsed="0.000000"/>
-</kw>
-<status status="FAIL" start="2026-02-21T14:53:45.808019" elapsed="0.006904">No browser is open.</status>
-</kw>
-<test id="s1-s8-t1" name="Checkout With Multiple Users From CSV" line="10">
-<status status="FAIL" start="2026-02-21T14:53:45.814923" elapsed="0.001001">Parent suite setup failed:
-No browser is open.</status>
-</test>
-<kw name="Close Website" owner="ecommerce_keywords" type="TEARDOWN">
-<kw name="Sleep" owner="BuiltIn">
-<msg time="2026-02-21T14:53:46.820166" level="INFO">Slept 1 second.</msg>
-<arg>${DELAY}</arg>
-<doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-02-21T14:53:45.819922" elapsed="1.000244"/>
-</kw>
-<kw name="Close Browser" owner="SeleniumLibrary">
-<doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-02-21T14:53:46.820166" elapsed="0.000000"/>
-</kw>
-<status status="PASS" start="2026-02-21T14:53:45.818925" elapsed="1.001241"/>
-</kw>
-<status status="FAIL" start="2026-02-21T14:53:45.802927" elapsed="1.017239">Suite setup failed:
-No browser is open.</status>
-</suite>
-<status status="FAIL" start="2026-02-21T14:53:38.370434" elapsed="8.452748"/>
-</suite>
-<statistics>
-<total>
-<stat pass="0" fail="8" skip="0">All Tests</stat>
-</total>
-<tag>
-</tag>
-<suite>
-<stat name="Tests" id="s1" pass="0" fail="8" skip="0">Tests</stat>
-<stat name="00 Invalid Login" id="s1-s1" pass="0" fail="1" skip="0">Tests.00 Invalid Login</stat>
-<stat name="01 Login" id="s1-s2" pass="0" fail="1" skip="0">Tests.01 Login</stat>
-<stat name="02 Product" id="s1-s3" pass="0" fail="1" skip="0">Tests.02 Product</stat>
-<stat name="03 Add To Cart" id="s1-s4" pass="0" fail="1" skip="0">Tests.03 Add To Cart</stat>
-<stat name="04 Update Cart" id="s1-s5" pass="0" fail="1" skip="0">Tests.04 Update Cart</stat>
-<stat name="05 Logout" id="s1-s6" pass="0" fail="1" skip="0">Tests.05 Logout</stat>
-<stat name="06 Remove From Empty Cart" id="s1-s7" pass="0" fail="1" skip="0">Tests.06 Remove From Empty Cart</stat>
-<stat name="07 Checkout" id="s1-s8" pass="0" fail="1" skip="0">Tests.07 Checkout</stat>
-</suite>
-</statistics>
-<errors>
-<msg time="2026-02-21T14:53:44.775839" level="WARN">Error in file 'C:\Users\Admin\Desktop\Wipro_Group5_Project-main\Ecommerce\robot-framework\keywords\ecommerce_keywords.robot' on line 2: Suite 'Tests.06 Remove From Empty Cart' has already imported library 'SeleniumLibrary' with different arguments. This import is ignored.</msg>
-</errors>
-</robot>
+<status status="FAIL" start="2026-02-22T15:15:32.711739" elapsed="0.000000">

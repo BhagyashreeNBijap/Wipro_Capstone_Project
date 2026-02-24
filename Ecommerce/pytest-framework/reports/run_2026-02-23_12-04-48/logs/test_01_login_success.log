@@ -1,0 +1,10 @@
+2026-02-23 12:05:40,405 - INFO - --- STARTING TEST CASE: Positive Login Success ---
+2026-02-23 12:05:40,406 - INFO - Navigating to SauceDemo homepage
+2026-02-23 12:05:42,358 - INFO - Entering username character by character...
+2026-02-23 12:05:44,296 - INFO - POSITIVE ASSERT: Username field verified correctly.
+2026-02-23 12:05:45,097 - INFO - Entering password character by character...
+2026-02-23 12:05:46,786 - INFO - POSITIVE ASSERT: Password field verified correctly.
+2026-02-23 12:05:47,587 - INFO - Clicking the login button...
+2026-02-23 12:05:49,315 - INFO - Login complete. Current URL is: https://www.saucedemo.com/inventory.html
+2026-02-23 12:05:49,316 - INFO - SUCCESS ASSERT: Redirected to Inventory page successfully.
+2026-02-23 12:05:49,316 - INFO - --- TEST CASE COMPLETED PASSED ---

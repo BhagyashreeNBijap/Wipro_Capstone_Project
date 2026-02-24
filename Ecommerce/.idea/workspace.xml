@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="029c7532-982d-4095-8790-64f884c6f523" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-20_19-07-26/edge.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-20_19-07-26/errors/checkout_fail_firstname_1771595002.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-20_19-07-26/errors/checkout_fail_firstname_1771595019.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-20_19-07-26/errors/checkout_fail_missing_1771594985.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-20_19-07-26/errors/login_err_empty_user.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-20_19-07-26/errors/login_err_invalidusername.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-20_19-07-26/errors/login_err_lockedoutuser.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-20_19-07-26/errors/login_err_standarduser.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-20_19-07-26/errors/remove_without_adding.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-20_19-07-26/logs/test_00_neg_logins_-secret_sauce-username is required_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-20_19-07-26/logs/test_00_neg_logins_invalidusername-invalidpassword-do not match any user_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-20_19-07-26/logs/test_00_neg_logins_locked_out_user-secret_sauce-Sorry, this user has been locked out_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-20_19-07-26/logs/test_00_neg_logins_standard_user--password is required_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-20_19-07-26/logs/test_01_login_success.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-20_19-07-26/logs/test_02_add_items.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-20_19-07-26/logs/test_03_remove_item.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-20_19-07-26/logs/test_04_verify_random_checkout.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-20_19-07-26/logs/test_05_remove_without_adding.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-20_19-07-26/logs/test_master_flow_row0_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-20_19-07-26/logs/test_master_flow_row1_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-20_19-07-26/logs/test_master_flow_row2_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-20_19-07-26/logs/test_master_flow_row3_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-20_19-07-26/logs/test_master_flow_row4_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-20_19-07-26/logs/test_master_flow_row5_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-20_19-07-26/logs/test_master_flow_row6_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-20_19-07-26/logs/test_master_flow_row7_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-20_19-07-26/logs/test_master_flow_row8_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-20_19-07-26/screenshots/fail_test_05_remove_without_adding_190932.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-14-30/chrome.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-14-30/errors/checkout_fail_firstname_1771663847.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-14-30/errors/checkout_fail_firstname_1771663865.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-14-30/errors/checkout_fail_missing_1771663829.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-14-30/errors/login_err_empty_user.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-14-30/errors/login_err_invalidusername.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-14-30/errors/login_err_lockedoutuser.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-14-30/errors/login_err_standarduser.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-14-30/errors/remove_without_adding.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-14-30/logs/test_00_neg_logins_-secret_sauce-username is required_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-14-30/logs/test_00_neg_logins_invalidusername-invalidpassword-do not match any user_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-14-30/logs/test_00_neg_logins_locked_out_user-secret_sauce-Sorry, this user has been locked out_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-14-30/logs/test_00_neg_logins_standard_user--password is required_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-14-30/logs/test_01_login_success.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-14-30/logs/test_02_add_items.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-14-30/logs/test_03_remove_item.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-14-30/logs/test_04_verify_random_checkout.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-14-30/logs/test_05_remove_without_adding.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-14-30/logs/test_master_flow_row0_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-14-30/logs/test_master_flow_row1_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-14-30/logs/test_master_flow_row2_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-14-30/logs/test_master_flow_row3_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-14-30/logs/test_master_flow_row4_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-14-30/logs/test_master_flow_row5_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-14-30/logs/test_master_flow_row6_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-14-30/logs/test_master_flow_row7_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-14-30/logs/test_master_flow_row8_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-14-30/screenshots/fail_test_05_remove_without_adding_141652.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-23-55/edge.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-23-55/errors/checkout_fail_firstname_1771664386.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-23-55/errors/checkout_fail_firstname_1771664403.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-23-55/errors/checkout_fail_missing_1771664369.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-23-55/errors/login_err_empty_user.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-23-55/errors/login_err_invalidusername.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-23-55/errors/login_err_lockedoutuser.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-23-55/errors/login_err_standarduser.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-23-55/errors/remove_without_adding.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-23-55/logs/test_00_neg_logins_-secret_sauce-username is required_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-23-55/logs/test_00_neg_logins_invalidusername-invalidpassword-do not match any user_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-23-55/logs/test_00_neg_logins_locked_out_user-secret_sauce-Sorry, this user has been locked out_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-23-55/logs/test_00_neg_logins_standard_user--password is required_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-23-55/logs/test_01_login_success.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-23-55/logs/test_02_add_items.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-23-55/logs/test_03_remove_item.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-23-55/logs/test_04_verify_random_checkout.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-23-55/logs/test_05_remove_without_adding.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-23-55/logs/test_master_flow_row0_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-23-55/logs/test_master_flow_row1_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-23-55/logs/test_master_flow_row2_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-23-55/logs/test_master_flow_row3_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-23-55/logs/test_master_flow_row4_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-23-55/logs/test_master_flow_row5_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-23-55/logs/test_master_flow_row6_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-23-55/logs/test_master_flow_row7_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-23-55/logs/test_master_flow_row8_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-23-55/screenshots/fail_test_05_remove_without_adding_142600.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-30-37/errors/checkout_fail_firstname_1771664851.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-30-37/errors/checkout_fail_firstname_1771664872.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-30-37/errors/checkout_fail_missing_1771664831.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-30-37/errors/login_err_empty_user.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-30-37/errors/login_err_invalidusername.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-30-37/errors/login_err_lockedoutuser.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-30-37/errors/login_err_standarduser.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-30-37/errors/remove_without_adding.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-30-37/firefox.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-30-37/logs/test_00_neg_logins_-secret_sauce-username is required_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-30-37/logs/test_00_neg_logins_invalidusername-invalidpassword-do not match any user_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-30-37/logs/test_00_neg_logins_locked_out_user-secret_sauce-Sorry, this user has been locked out_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-30-37/logs/test_00_neg_logins_standard_user--password is required_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-30-37/logs/test_01_login_success.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-30-37/logs/test_02_add_items.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-30-37/logs/test_03_remove_item.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-30-37/logs/test_04_verify_random_checkout.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-30-37/logs/test_05_remove_without_adding.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-30-37/logs/test_master_flow_row0_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-30-37/logs/test_master_flow_row1_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-30-37/logs/test_master_flow_row2_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-30-37/logs/test_master_flow_row3_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-30-37/logs/test_master_flow_row4_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-30-37/logs/test_master_flow_row5_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-30-37/logs/test_master_flow_row6_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-30-37/logs/test_master_flow_row7_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-30-37/logs/test_master_flow_row8_.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/reports/run_2026-02-21_14-30-37/screenshots/fail_test_05_remove_without_adding_143319.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/runcommand.txt" beforeDir="false" afterPath="$PROJECT_DIR$/pytest-framework/runcommand.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pytest-framework/tests/conftest.py" beforeDir="false" afterPath="$PROJECT_DIR$/pytest-framework/tests/conftest.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/robot-framework/$folder/output.xml" beforeDir="false" afterPath="$PROJECT_DIR$/robot-framework/$folder/output.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Foodie_App/Reports/Robot/2026-02-21_Run1/log.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Foodie_App/Reports/Robot/2026-02-21_Run1/output.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Foodie_App/Reports/Robot/2026-02-21_Run1/report.html" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 6
+}]]></component>
+  <component name="ProjectId" id="3A7KBY44PnfUXJoXPCXuvaazkFv" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-f2b7a9f6281b-6e1f45a539f7-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.29346.142" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="029c7532-982d-4095-8790-64f884c6f523" name="Changes" comment="" />
+      <created>1771938035023</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1771938035023</updated>
+    </task>
+    <servers />
+  </component>
+</project>

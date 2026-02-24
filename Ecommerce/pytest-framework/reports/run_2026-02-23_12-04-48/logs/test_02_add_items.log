@@ -1,0 +1,24 @@
+2026-02-23 12:05:54,980 - INFO - Navigating to site for smooth login...
+2026-02-23 12:05:55,384 - INFO - Entering username smoothly...
+2026-02-23 12:05:57,145 - INFO - Entering password smoothly...
+2026-02-23 12:05:59,436 - INFO - Login clicked.
+2026-02-23 12:05:59,436 - INFO - --- STARTING: Item Addition with Borders ---
+2026-02-23 12:05:59,488 - INFO - Scrolling to item 1: Sauce Labs Backpack
+2026-02-23 12:06:00,497 - INFO - Highlighting button for: Sauce Labs Backpack
+2026-02-23 12:06:01,055 - INFO - Added Sauce Labs Backpack to cart.
+2026-02-23 12:06:01,584 - INFO - Scrolling to item 2: Sauce Labs Bike Light
+2026-02-23 12:06:02,594 - INFO - Highlighting button for: Sauce Labs Bike Light
+2026-02-23 12:06:03,158 - INFO - Added Sauce Labs Bike Light to cart.
+2026-02-23 12:06:03,695 - INFO - Scrolling to item 3: Sauce Labs Bolt T-Shirt
+2026-02-23 12:06:04,703 - INFO - Highlighting button for: Sauce Labs Bolt T-Shirt
+2026-02-23 12:06:05,263 - INFO - Added Sauce Labs Bolt T-Shirt to cart.
+2026-02-23 12:06:05,806 - INFO - Scrolling to item 4: Sauce Labs Fleece Jacket
+2026-02-23 12:06:06,811 - INFO - Highlighting button for: Sauce Labs Fleece Jacket
+2026-02-23 12:06:07,381 - INFO - Added Sauce Labs Fleece Jacket to cart.
+2026-02-23 12:06:07,918 - INFO - Scrolling to item 5: Sauce Labs Onesie
+2026-02-23 12:06:08,928 - INFO - Highlighting button for: Sauce Labs Onesie
+2026-02-23 12:06:09,487 - INFO - Added Sauce Labs Onesie to cart.
+2026-02-23 12:06:11,034 - INFO - Cart badge value found: 5
+2026-02-23 12:06:11,036 - INFO - POSITIVE ASSERT: Badge correctly shows 5.
+2026-02-23 12:06:11,036 - INFO - NEGATIVE ASSERT: Cart is not empty.
+2026-02-23 12:06:11,036 - INFO - --- TEST CASE COMPLETED PASSED ---

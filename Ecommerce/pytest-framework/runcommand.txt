@@ -4,6 +4,5 @@ pytest tests/ -v -s --browser chrome
 To run in Edge:
 pytest tests/ -v -s --browser edge
 
-To run in Edge:
-pytest tests/ -v -s --browser firefox
+
 

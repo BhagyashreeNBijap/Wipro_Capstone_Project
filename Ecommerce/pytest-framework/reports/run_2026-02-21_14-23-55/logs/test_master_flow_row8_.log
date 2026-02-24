@@ -1,4 +1,0 @@
-2026-02-21 14:29:51,493 - INFO - --- STARTING: User firstname ---
-2026-02-21 14:30:03,179 - ERROR - DYNAMIC ERROR: Error: Postal Code is required
-2026-02-21 14:30:03,272 - INFO - Screenshot saved to: reports\run_2026-02-21_14-23-55\errors\checkout_fail_firstname_1771664403.png
-2026-02-21 14:30:03,272 - INFO - Terminating current row and moving to next...

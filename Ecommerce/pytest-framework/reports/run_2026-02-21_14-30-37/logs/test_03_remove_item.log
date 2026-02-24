@@ -1,8 +1,0 @@
-2026-02-21 14:32:28,654 - INFO - --- STARTING TEST CASE: Remove Item Flow ---
-2026-02-21 14:32:31,655 - INFO - Added item 1
-2026-02-21 14:32:32,646 - INFO - Added item 2
-2026-02-21 14:32:33,638 - INFO - Added item 3
-2026-02-21 14:32:34,618 - INFO - Added item 4
-2026-02-21 14:32:35,598 - INFO - Added item 5
-2026-02-21 14:32:37,290 - INFO - Locating Sauce Labs Backpack for removal...
-2026-02-21 14:32:37,681 - INFO - POSITIVE ASSERT: Count is exactly 4.
